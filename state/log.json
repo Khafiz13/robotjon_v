@@ -1,7 +1,64 @@
 {
  "posts": [
-  {"slug": "001-taksist", "kasb": "taksist", "status": "ready", "media_id": null, "posted_at": null, "stats": null}
+  {
+   "slug": "001-taksist",
+   "kasb": "taksist",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null,
+   "stats": null,
+   "last_attempt": {
+    "at": "2026-12-18T20:38+05:00",
+    "result": "failed",
+    "error": "Instagram: akkauntda obunachi kam, Trial Reel yaratib bo'lmaydi. Oddiy Reel sifatida joylanmadi (muallif qarori kerak)."
+   }
+  },
+  {
+   "slug": "01-dasturchining-hayoti",
+   "kasb": "dasturchi",
+   "status": "posted",
+   "media_id": "18010707146793031",
+   "posted_at": "2026-12-16T12:14:17+00:00",
+   "permalink": "https://www.instagram.com/reel/DhAk7VMBTc9/",
+   "stats": {
+    "at": "2026-12-18T20:38+05:00",
+    "views": 122,
+    "reach": 105,
+    "saves": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "avg_watch_ms": 15528,
+    "skip_rate": 0.449
+   }
+  },
+  {
+   "slug": "03-korporativ-strategiya",
+   "kasb": "direktor/IT",
+   "status": "posted",
+   "media_id": "18121598987009272",
+   "posted_at": "2026-12-16T14:13:43+00:00",
+   "permalink": "https://www.instagram.com/reel/DhAynNthbFJ/",
+   "stats": {
+    "at": "2026-12-18T20:38+05:00",
+    "views": 146,
+    "reach": 123,
+    "saves": 0,
+    "shares": 32,
+    "likes": 0,
+    "comments": 0,
+    "avg_watch_ms": 18528,
+    "skip_rate": 0.52
+   }
+  }
  ],
- "stories": [],
+ "stories": [
+  {
+   "file": "stories/2026-12-18-pm.jpg",
+   "text": "Robotjon fakti: odam ishdan 18:00 da chiqadi, ish odamdan 23:00 da chiqadi",
+   "media_id": "17998928430096562",
+   "posted_at": "2026-12-18T20:38+05:00"
+  }
+ ],
  "notes": "status: ready = tayyor, hali joylanmagan (keyingi run birinchi shuni joylaydi); posted = joylangan."
 }
