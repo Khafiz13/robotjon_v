@@ -3,15 +3,12 @@
   {
    "slug": "001-taksist",
    "kasb": "taksist",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null,
+   "status": "posted",
+   "media_id": "17902515630614692",
+   "posted_at": "2026-12-18T20:41+05:00",
    "stats": null,
-   "last_attempt": {
-    "at": "2026-12-18T20:38+05:00",
-    "result": "failed",
-    "error": "Instagram: akkauntda obunachi kam, Trial Reel yaratib bo'lmaydi. Oddiy Reel sifatida joylanmadi (muallif qarori kerak)."
-   }
+   "format": "reel",
+   "caption": "Yo'lovchi: \"2 daqiqada chiqaman\" 🙂\nTaksist esa eshik oldida kutishda davom etyapti 🚕\n\nSizda ham shunaqa bo'lganmi? Izohda yozing 👇\n\n#robotjon #uzbek #taksist #taksi #toshkent"
   },
   {
    "slug": "01-dasturchining-hayoti",
@@ -60,5 +57,9 @@
    "posted_at": "2026-12-18T20:38+05:00"
   }
  ],
- "notes": "status: ready = tayyor, hali joylanmagan (keyingi run birinchi shuni joylaydi); posted = joylangan."
+ "notes": "status: ready = tayyor, hali joylanmagan (keyingi run birinchi shuni joylaydi); posted = joylangan.",
+ "followers": {
+  "at": "2026-12-18T20:41+05:00",
+  "count": 0
+ }
 }

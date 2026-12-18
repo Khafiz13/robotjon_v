@@ -6,8 +6,8 @@ Instagram: **@robotjon_chat** (Windsor.ai, connector `instagram`, account id `17
 ## Kunlik jadval (Asia/Tashkent)
 | Vaqt | Nima |
 |---|---|
-| 08:00–10:00 | 1 ta video (Trial Reel) + 1 ta profil storisi |
-| 19:00–20:00 | 1 ta video (Trial Reel) + 1 ta profil storisi |
+| 08:00–10:00 | 1 ta video (Reel, pastdagi 200 qoidasi) + 1 ta profil storisi |
+| 19:00–20:00 | 1 ta video (Reel, pastdagi 200 qoidasi) + 1 ta profil storisi |
 
 Har bir run: 1 video + 1 storis. Muallif (Khafizullo) bilan kelishilgan: **so'ramasdan joylanadi**.
 
@@ -54,8 +54,11 @@ Har bir run: 1 video + 1 storis. Muallif (Khafizullo) bilan kelishilgan: **so'ra
    (push'dan keyin 200 qaytguncha `curl -sI` bilan tekshir).
 
 ## Joylash (Windsor `execute_action`, connector `instagram`, account `17841428736563567`)
-- Video: action `create_video_post`, params: `video_url`, `caption` (script.json dagi, bo'sh bo'lmasin), `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`
-  (Instagram yaxshi ishlasa avtomatik obunachilarga chiqaradi), `thumb_offset: 1000`.
+- Video: action `create_video_post`, params: `video_url`, `caption` (script.json dagi, bo'sh bo'lmasin), `thumb_offset: 1000`.
+  **200 qoidasi (muallif qarori, 2026-12-18):** avval `followers_count` ni ol (get_data, `date_preset: last_1dT`).
+  Obunachi **200 tadan kam** → ODDIY Reel, `trial_params` berilmaydi (Instagram kam obunachili akkauntga Trial Reel bermaydi).
+  **200 va undan ko'p** → Trial Reel: `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`
+  (Instagram yaxshi ishlasa avtomatik obunachilarga chiqaradi).
 - Storis (videoga BOG'LIQ EMAS, profilga oid): `python3 pipeline/make_story.py stories/<sana>-<am|pm>.jpg <mood> "<qator>" ...`
   → push → action `create_story` `image_url` = raw havola. Mavzular: kun kayfiyati, ishxona/hayot haqida kinoyali gap,
   savol ("Qaysi kasbni ko'rmoqchisiz? Izohda yozing"), Robotjon "fakti". Har kuni boshqacha.
