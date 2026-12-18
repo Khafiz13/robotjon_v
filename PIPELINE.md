@@ -38,7 +38,9 @@ Har bir run: 1 video + 1 storis. Muallif (Khafizullo) bilan kelishilgan: **so'ra
 - `intro_card`: "BUGUN ROBOTJON: <KASB>".
 - `intro_tts`: `[playful] Bugun Ro'bo'tjon... <kasb>!` — **"Ro'bo'tjon" deb yoziladi** (talaffuz uchun).
 - `cta`: ["<kasb> do'stlaringizga yuboring", "va OBUNA bo'ling", "ertaga yangi kasb"] (kechqurun: "keyingi kasb ertalab").
-- `caption`: 2–3 qator + savol + "Izohda yozing 👇" + 5–7 heshteg (#robotjon #uzbek doim).
+- `caption` (har bir video ostidagi tavsif, MAJBURIY): 2–3 qisqa qator — vaziyatni kinoya bilan ochadi (punchline'ni oshkor qilmaydi),
+  keyin tomoshabinga savol + "Izohda yozing 👇", oxirida **aniq 5 ta heshteg**: #robotjon + #uzbek + kasbga oid 3 ta
+  (masalan #taksist #taksi #toshkent). 5 tadan ko'p ham, kam ham emas.
 
 ## Ishlab chiqarish
 1. Ovoz: ElevenLabs `creative_generate_speech`, voice **Davronbek – Journalist** `agoC45V78njTIxYzwmSb`,
@@ -52,7 +54,7 @@ Har bir run: 1 video + 1 storis. Muallif (Khafizullo) bilan kelishilgan: **so'ra
    (push'dan keyin 200 qaytguncha `curl -sI` bilan tekshir).
 
 ## Joylash (Windsor `execute_action`, connector `instagram`, account `17841428736563567`)
-- Video: action `create_video_post`, params: `video_url`, `caption`, `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`
+- Video: action `create_video_post`, params: `video_url`, `caption` (script.json dagi, bo'sh bo'lmasin), `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`
   (Instagram yaxshi ishlasa avtomatik obunachilarga chiqaradi), `thumb_offset: 1000`.
 - Storis (videoga BOG'LIQ EMAS, profilga oid): `python3 pipeline/make_story.py stories/<sana>-<am|pm>.jpg <mood> "<qator>" ...`
   → push → action `create_story` `image_url` = raw havola. Mavzular: kun kayfiyati, ishxona/hayot haqida kinoyali gap,
