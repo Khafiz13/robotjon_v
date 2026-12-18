@@ -1,0 +1,117 @@
+{
+ "slug": "001-taksist",
+ "kasb": "taksist",
+ "title": [
+  "Taksistning",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: TAKSIST",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... taksist!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Taksist"
+  },
+  "O": {
+   "name": "Ozoda",
+   "role": "Yo'lovchi",
+   "avatar": "O"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "8:10",
+   "lines": [
+    "aka, 2 daqiqada chiqaman"
+   ]
+  },
+  {
+   "type": "card",
+   "text": "25 DAQIQADAN KEYIN"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "8:35",
+   "lines": [
+    "chiqdim",
+    "qayerdasiz?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "8:35",
+   "lines": [
+    "25 daqiqadan beri",
+    "eshigingiz oldidaman"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "8:36",
+   "lines": [
+    "voy, telefonim ovozsiz ekan"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "8:36",
+   "lines": [
+    "yo'l haqi 18 ming"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "8:37",
+   "lines": [
+    "ilovada 15 ming edi-ku"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "8:37",
+   "lines": [
+    "kutish ham pullik"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "8:38",
+   "lines": [
+    "mayli, 15 ming beraman",
+    "lekin yo'lda nonga",
+    "to'xtab o'tamiz"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "8:38",
+   "lines": [
+    "nonni ham",
+    "2 daqiqada olasizmi?"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "taksist do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "ertaga yangi kasb"
+ ],
+ "caption": "Yo'lovchi: \"2 daqiqada chiqaman\" 🙂\nTaksist: 25 daqiqadan beri kutyapti 🚕\n\nSizda ham shunaqa bo'lganmi? Izohda yozing 👇\n\n#taksi #taksist #yandexgo #toshkent #robotjon #uzbek #hazil"
+}
