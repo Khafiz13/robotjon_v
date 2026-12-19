@@ -1,14 +1,35 @@
 {
  "posts": [
   {
+   "slug": "002-usta",
+   "kasb": "usta",
+   "status": "posted",
+   "media_id": "18160585564521753",
+   "posted_at": "2026-12-19T09:16+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "Mijoz: \"5 daqiqalik ish ekan, o'zim tuzataman\" 🔧\nUsta indamadi. Telefonini yoniga qo'yib, kutib o'tirdi 🙂\n\nSizning uyda ham \"o'zim qilaman\" deydigan odam bormi? Izohda yozing 👇\n\n#robotjon #uzbek #usta #santexnik #remont"
+  },
+  {
    "slug": "001-taksist",
    "kasb": "taksist",
    "status": "posted",
    "media_id": "17902515630614692",
    "posted_at": "2026-12-18T20:41+05:00",
-   "stats": null,
+   "stats": {
+    "at": "2026-12-19T09:16+05:00",
+    "views": 148,
+    "reach": 130,
+    "saves": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "avg_watch_ms": 10852,
+    "skip_rate": 0.625
+   },
    "format": "reel",
-   "caption": "Yo'lovchi: \"2 daqiqada chiqaman\" 🙂\nTaksist esa eshik oldida kutishda davom etyapti 🚕\n\nSizda ham shunaqa bo'lganmi? Izohda yozing 👇\n\n#robotjon #uzbek #taksist #taksi #toshkent"
+   "caption": "Yo'lovchi: \"2 daqiqada chiqaman\" 🙂\nTaksist esa eshik oldida kutishda davom etyapti 🚕\n\nSizda ham shunaqa bo'lganmi? Izohda yozing 👇\n\n#robotjon #uzbek #taksist #taksi #toshkent",
+   "permalink": "https://www.instagram.com/reel/DhGGNnbi9U2/"
   },
   {
    "slug": "01-dasturchining-hayoti",
@@ -18,7 +39,7 @@
    "posted_at": "2026-12-16T12:14:17+00:00",
    "permalink": "https://www.instagram.com/reel/DhAk7VMBTc9/",
    "stats": {
-    "at": "2026-12-18T20:38+05:00",
+    "at": "2026-12-19T09:16+05:00",
     "views": 122,
     "reach": 105,
     "saves": 0,
@@ -37,19 +58,25 @@
    "posted_at": "2026-12-16T14:13:43+00:00",
    "permalink": "https://www.instagram.com/reel/DhAynNthbFJ/",
    "stats": {
-    "at": "2026-12-18T20:38+05:00",
+    "at": "2026-12-19T09:16+05:00",
     "views": 146,
     "reach": 123,
     "saves": 0,
     "shares": 32,
     "likes": 0,
     "comments": 0,
-    "avg_watch_ms": 18528,
+    "avg_watch_ms": 18387,
     "skip_rate": 0.52
    }
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-19-am.jpg",
+   "text": "Shanba kuni eng ko'p aytiladigan yolg'on: «5 daqiqada turaman»",
+   "media_id": "18053225753668337",
+   "posted_at": "2026-12-19T09:16+05:00"
+  },
   {
    "file": "stories/2026-12-18-pm.jpg",
    "text": "Robotjon fakti: odam ishdan 18:00 da chiqadi, ish odamdan 23:00 da chiqadi",
@@ -59,7 +86,7 @@
  ],
  "notes": "status: ready = tayyor, hali joylanmagan (keyingi run birinchi shuni joylaydi); posted = joylangan.",
  "followers": {
-  "at": "2026-12-18T20:41+05:00",
+  "at": "2026-12-19T09:16+05:00",
   "count": 0
  }
 }
