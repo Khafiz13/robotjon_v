@@ -1,0 +1,127 @@
+{
+ "slug": "003-oqituvchi",
+ "kasb": "o'qituvchi",
+ "title": [
+  "O'qituvchining",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: O'QITUVCHI",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... o'qituvchi!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "O'qituvchi"
+  },
+  "K": {
+   "name": "Nilufar opa",
+   "role": "O'quvchining onasi",
+   "avatar": "K"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "20:10",
+   "lines": [
+    "ustoz, o'g'limga",
+    "nega 2 qo'ydingiz?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "20:11",
+   "lines": [
+    "uy vazifasi xato"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "20:11",
+   "lines": [
+    "bo'lishi mumkin emas!",
+    "qaytadan tekshiring"
+   ]
+  },
+  {
+   "type": "card",
+   "text": "10 DAQIQADAN KEYIN"
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "20:21",
+   "lines": [
+    "8 ta misoldan 7 tasi xato"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "20:22",
+   "lines": [
+    "siz noto'g'ri tekshirgansiz",
+    "men o'zim yechganman!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "20:22",
+   "lines": [
+    "o'g'lingiz-chi?"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "20:23",
+   "lines": [
+    "u uxlab qolgan edi"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "20:23",
+   "lines": [
+    "tushunarli",
+    "unda 2 bahoni",
+    "sizga o'tkazamiz"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "20:24",
+   "lines": [
+    "voy, endi nima qilay?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "20:24",
+   "lines": [
+    "ertaga maktabga",
+    "ota-onangiz bilan keling"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "o'qituvchi do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "keyingi kasb ertalab"
+ ],
+ "caption": "Ona: \"O'g'limga nega 2 qo'ydingiz?\" 😤\nUstoz daftarni qaytadan tekshirdi. Keyin onaga bitta savol berdi 🙂\n\nSizning uyda uy vazifasini kim qiladi? Izohda yozing 👇\n\n#robotjon #uzbek #oqituvchi #maktab #uyvazifasi"
+}
