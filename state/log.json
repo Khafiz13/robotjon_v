@@ -3,9 +3,9 @@
   {
    "slug": "003-oqituvchi",
    "kasb": "o'qituvchi",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null,
+   "status": "posted",
+   "media_id": "17995097133093375",
+   "posted_at": "2026-12-19T19:23+05:00",
    "stats": null,
    "format": "reel",
    "caption": "Ona: \"O'g'limga nega 2 qo'ydingiz?\" 😤\nUstoz daftarni qaytadan tekshirdi. Keyin onaga bitta savol berdi 🙂\n\nSizning uyda uy vazifasini kim qiladi? Izohda yozing 👇\n\n#robotjon #uzbek #oqituvchi #maktab #uyvazifasi"
@@ -92,6 +92,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-19-pm.jpg",
+   "text": "Ertaga yakshanba. Dam olaman degan odamga uyda 7 ta ish topiladi. Sizga nechta topildi?",
+   "media_id": "18048462221836801",
+   "posted_at": "2026-12-19T19:23+05:00"
+  },
   {
    "file": "stories/2026-12-19-am.jpg",
    "text": "Shanba kuni eng ko'p aytiladigan yolg'on: «5 daqiqada turaman»",
