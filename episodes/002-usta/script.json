@@ -1,0 +1,118 @@
+{
+ "slug": "002-usta",
+ "kasb": "usta",
+ "title": [
+  "Ustaning",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: USTA",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... usta!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Usta"
+  },
+  "S": {
+   "name": "Sanjar aka",
+   "role": "Mijoz",
+   "avatar": "S"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "10:05",
+   "lines": [
+    "usta, jo'mrak oqyapti",
+    "qancha bo'ladi?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:06",
+   "lines": [
+    "200 ming"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "10:06",
+   "lines": [
+    "5 daqiqalik ishga-ya?",
+    "o'zim tuzataman"
+   ]
+  },
+  {
+   "type": "card",
+   "text": "2 SOATDAN KEYIN"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "12:10",
+   "lines": [
+    "usta, tez keling",
+    "pastki qo'shni chiqdi"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "12:10",
+   "lines": [
+    "mehmongami?"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "12:11",
+   "lines": [
+    "yo'q, shiftidan",
+    "suv oqyapti ekan"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "12:11",
+   "lines": [
+    "endi 500 ming"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "12:12",
+   "lines": [
+    "ertalab 200 ming edi-ku!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "12:12",
+   "lines": [
+    "200 – jo'mrak uchun",
+    "300 – siz tuzatganingizni",
+    "qayta tuzatish uchun"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "usta do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "ertaga yangi kasb"
+ ],
+ "caption": "Mijoz: \"5 daqiqalik ish ekan, o'zim tuzataman\" 🔧\nUsta indamadi. Telefonini yoniga qo'yib, kutib o'tirdi 🙂\n\nSizning uyda ham \"o'zim qilaman\" deydigan odam bormi? Izohda yozing 👇\n\n#robotjon #uzbek #usta #santexnik #remont"
+}
