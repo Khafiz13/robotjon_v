@@ -1,0 +1,117 @@
+{
+ "slug": "005-shifokor",
+ "kasb": "shifokor",
+ "title": [
+  "Shifokorning",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: SHIFOKOR",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... shifokor!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Shifokor"
+  },
+  "S": {
+   "name": "Sanjar aka",
+   "role": "Bemor",
+   "avatar": "S"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "21:40",
+   "lines": [
+    "doktor, bir oydan beri",
+    "qo'shnimning dorisini",
+    "ichyapman"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "21:41",
+   "lines": [
+    "nega?!"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "21:41",
+   "lines": [
+    "Lola opaga yordam berdi",
+    "yuzi ochilib ketdi"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "21:42",
+   "lines": [
+    "sizga-chi?"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "21:42",
+   "lines": [
+    "menda qorin chiqyapti"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "21:43",
+   "lines": [
+    "qutisini o'qing-chi"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "card",
+   "text": "2 DAQIQADAN KEYIN"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "21:45",
+   "lines": [
+    "\"homiladorlar uchun",
+    "vitamin\" deb yozilgan"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "21:45",
+   "lines": [
+    "doktor, endi nima bo'ladi?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "21:46",
+   "lines": [
+    "sizni UZIga yozdim",
+    "xotiningiz bilan keling"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "shifokor do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "keyingi kasb ertalab"
+ ],
+ "caption": "Bemor: \"Qo'shnimga yordam bergan dorini men ham ichyapman\" 💊\nShifokor urishmadi. Faqat \"qutisini o'qing-chi\" dedi 🙂\n\nSizda ham qo'shnining maslahati bilan dori ichadigan odam bormi? Izohda yozing 👇\n\n#robotjon #uzbek #shifokor #doktor #dori"
+}
