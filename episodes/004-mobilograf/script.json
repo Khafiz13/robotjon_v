@@ -1,0 +1,127 @@
+{
+ "slug": "004-mobilograf",
+ "kasb": "mobilograf",
+ "title": [
+  "Mobilografning",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: MOBILOGRAF",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... mobilograf!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Mobilograf"
+  },
+  "Q": {
+   "name": "Karima opa",
+   "role": "Qaynona",
+   "avatar": "Q"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "Q",
+   "time": "11:02",
+   "lines": [
+    "to'y videosi chiroyli",
+    "lekin kelin ko'p ekan"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "11:03",
+   "lines": [
+    "opa, bu uning to'yi-ku"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "Q",
+   "time": "11:03",
+   "lines": [
+    "to'yga pulni men berdim!",
+    "kelinni qisqartiring"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "11:04",
+   "lines": [
+    "xo'p bo'ladi"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "card",
+   "text": "1 SOATDAN KEYIN"
+  },
+  {
+   "type": "msg",
+   "who": "Q",
+   "time": "12:05",
+   "lines": [
+    "endi yaxshi",
+    "faqat o'g'lim ham",
+    "kelinga qarayveribdi"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "12:05",
+   "lines": [
+    "uni ham kesaymi?"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "Q",
+   "time": "12:06",
+   "lines": [
+    "kesing!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "12:20",
+   "lines": [
+    "kesdim. videoda endi",
+    "siz va osh qoldi"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "Q",
+   "time": "12:21",
+   "lines": [
+    "zo'r! nomini nima qo'yamiz?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "12:21",
+   "lines": [
+    "\"Tug'ilgan kuningiz",
+    "bilan, Karima opa!\""
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "mobilograf do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "ertaga yangi kasb"
+ ],
+ "caption": "Qaynona: \"To'y videosi chiroyli, lekin kelin ko'p ekan\" 🎥\nMobilograf bahslashmadi. Aytganini qildi, hammasini 🙂\n\nSizning to'y videongizda eng ko'p kim chiqqan? Izohda yozing 👇\n\n#robotjon #uzbek #mobilograf #toy #qaynona"
+}

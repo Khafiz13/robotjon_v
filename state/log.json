@@ -1,14 +1,35 @@
 {
  "posts": [
   {
+   "slug": "004-mobilograf",
+   "kasb": "mobilograf",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null,
+   "stats": null,
+   "format": "reel",
+   "caption": "Qaynona: \"To'y videosi chiroyli, lekin kelin ko'p ekan\" 🎥\nMobilograf bahslashmadi. Aytganini qildi, hammasini 🙂\n\nSizning to'y videongizda eng ko'p kim chiqqan? Izohda yozing 👇\n\n#robotjon #uzbek #mobilograf #toy #qaynona"
+  },
+  {
    "slug": "003-oqituvchi",
    "kasb": "o'qituvchi",
    "status": "posted",
    "media_id": "17995097133093375",
    "posted_at": "2026-12-19T19:23+05:00",
-   "stats": null,
+   "stats": {
+    "at": "2026-12-20T09:15+05:00",
+    "views": 120,
+    "reach": 109,
+    "saves": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "avg_watch_ms": 5546,
+    "skip_rate": 0.795
+   },
    "format": "reel",
-   "caption": "Ona: \"O'g'limga nega 2 qo'ydingiz?\" 😤\nUstoz daftarni qaytadan tekshirdi. Keyin onaga bitta savol berdi 🙂\n\nSizning uyda uy vazifasini kim qiladi? Izohda yozing 👇\n\n#robotjon #uzbek #oqituvchi #maktab #uyvazifasi"
+   "caption": "Ona: \"O'g'limga nega 2 qo'ydingiz?\" 😤\nUstoz daftarni qaytadan tekshirdi. Keyin onaga bitta savol berdi 🙂\n\nSizning uyda uy vazifasini kim qiladi? Izohda yozing 👇\n\n#robotjon #uzbek #oqituvchi #maktab #uyvazifasi",
+   "permalink": "https://www.instagram.com/reel/DhIiFifBxfY/"
   },
   {
    "slug": "002-usta",
@@ -17,15 +38,15 @@
    "media_id": "18160585564521753",
    "posted_at": "2026-12-19T09:16+05:00",
    "stats": {
-    "at": "2026-12-19T19:25+05:00",
-    "views": 132,
-    "reach": 122,
+    "at": "2026-12-20T09:15+05:00",
+    "views": 133,
+    "reach": 123,
     "saves": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
-    "avg_watch_ms": 7255,
-    "skip_rate": 0.694
+    "avg_watch_ms": 7181,
+    "skip_rate": 0.688
    },
    "format": "reel",
    "caption": "Mijoz: \"5 daqiqalik ish ekan, o'zim tuzataman\" 🔧\nUsta indamadi. Telefonini yoniga qo'yib, kutib o'tirdi 🙂\n\nSizning uyda ham \"o'zim qilaman\" deydigan odam bormi? Izohda yozing 👇\n\n#robotjon #uzbek #usta #santexnik #remont",
@@ -38,14 +59,14 @@
    "media_id": "17902515630614692",
    "posted_at": "2026-12-18T20:41+05:00",
    "stats": {
-    "at": "2026-12-19T19:25+05:00",
+    "at": "2026-12-20T09:15+05:00",
     "views": 148,
     "reach": 130,
     "saves": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
-    "avg_watch_ms": 10719,
+    "avg_watch_ms": 10652,
     "skip_rate": 0.625
    },
    "format": "reel",
@@ -60,14 +81,14 @@
    "posted_at": "2026-12-16T12:14:17+00:00",
    "permalink": "https://www.instagram.com/reel/DhAk7VMBTc9/",
    "stats": {
-    "at": "2026-12-19T19:25+05:00",
+    "at": "2026-12-20T09:15+05:00",
     "views": 122,
     "reach": 105,
     "saves": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
-    "avg_watch_ms": 15397,
+    "avg_watch_ms": 15271,
     "skip_rate": 0.449
    }
   },
@@ -79,14 +100,14 @@
    "posted_at": "2026-12-16T14:13:43+00:00",
    "permalink": "https://www.instagram.com/reel/DhAynNthbFJ/",
    "stats": {
-    "at": "2026-12-19T19:25+05:00",
+    "at": "2026-12-20T09:15+05:00",
     "views": 146,
     "reach": 123,
     "saves": 0,
     "shares": 32,
     "likes": 0,
     "comments": 0,
-    "avg_watch_ms": 18255,
+    "avg_watch_ms": 18125,
     "skip_rate": 0.52
    }
   }
@@ -113,7 +134,7 @@
  ],
  "notes": "status: ready = tayyor, hali joylanmagan (keyingi run birinchi shuni joylaydi); posted = joylangan.",
  "followers": {
-  "at": "2026-12-19T19:25+05:00",
+  "at": "2026-12-20T09:15+05:00",
   "count": 0
  }
 }
