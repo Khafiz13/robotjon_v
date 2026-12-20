@@ -3,9 +3,9 @@
   {
    "slug": "005-shifokor",
    "kasb": "shifokor",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null,
+   "status": "posted",
+   "media_id": "17919349860665471",
+   "posted_at": "2026-12-20T19:23+05:00",
    "stats": null,
    "format": "reel",
    "caption": "Bemor: \"Qo'shnimga yordam bergan dorini men ham ichyapman\" 💊\nShifokor urishmadi. Faqat \"qutisini o'qing-chi\" dedi 🙂\n\nSizda ham qo'shnining maslahati bilan dori ichadigan odam bormi? Izohda yozing 👇\n\n#robotjon #uzbek #shifokor #doktor #dori"
@@ -134,6 +134,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-20-pm.jpg",
+   "text": "Yakshanba, kech soat 8. Dam olish kuni tugadi. Dam olish esa hali boshlanmadi.",
+   "media_id": "18084183437470706",
+   "posted_at": "2026-12-20T19:23+05:00"
+  },
   {
    "file": "stories/2026-12-20-am.jpg",
    "text": "Yakshanba nonushtasi: bitta choy, uchta non va «qachon uylanasan?» degan savol. Sizda qaysi savol beriladi?",
