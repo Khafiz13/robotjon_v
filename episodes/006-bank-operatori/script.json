@@ -1,0 +1,119 @@
+{
+ "slug": "006-bank-operatori",
+ "kasb": "bank operatori",
+ "title": [
+  "Bank operatorining",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: BANK OPERATORI",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... bank operatori!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Bank operatori"
+  },
+  "K": {
+   "name": "Nodira opa",
+   "role": "Mijoz",
+   "avatar": "K"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:15",
+   "lines": [
+    "opa, men bankdanman",
+    "kartangizdan pul ketyapti!"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "10:15",
+   "lines": [
+    "bilaman sizlarni!",
+    "firibgarsiz!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:16",
+   "lines": [
+    "SMS kodni hech kimga",
+    "aytmadingizmi?"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "10:16",
+   "lines": [
+    "men hushyor ayolman",
+    "faqat bankdagi",
+    "yigitga aytdim"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:17",
+   "lines": [
+    "qaysi yigitga?!"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "10:17",
+   "lines": [
+    "ertalab o'zi telefon qildi",
+    "juda odobli ekan"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:18",
+   "lines": [
+    "firibgar o'sha-ku, opa!",
+    "kartani bloklayapman"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "10:18",
+   "lines": [
+    "bloklamang!",
+    "50 million yutug'im",
+    "tushishi kerak"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:19",
+   "lines": [
+    "yutuq tushdi, opa",
+    "faqat o'sha yigitga"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "bank operatori do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "ertaga yangi kasb"
+ ],
+ "caption": "Mijoz: \"Bilaman sizlarni, firibgarsiz!\" 💳\nBank operatori xafa bo'lmadi. Faqat SMS kod haqida bitta savol berdi 🙂\n\nSizga ham \"bankdanman\" deb telefon qilishganmi? Izohda yozing 👇\n\n#robotjon #uzbek #bank #karta #firibgar"
+}
