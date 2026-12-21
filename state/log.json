@@ -3,9 +3,9 @@
   {
    "slug": "006-bank-operatori",
    "kasb": "bank operatori",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null,
+   "status": "posted",
+   "media_id": "18162774634512408",
+   "posted_at": "2026-12-21T09:16+05:00",
    "stats": null,
    "format": "reel",
    "caption": "Mijoz: \"Bilaman sizlarni, firibgarsiz!\" 💳\nBank operatori xafa bo'lmadi. Faqat SMS kod haqida bitta savol berdi 🙂\n\nSizga ham \"bankdanman\" deb telefon qilishganmi? Izohda yozing 👇\n\n#robotjon #uzbek #bank #karta #firibgar"
@@ -155,6 +155,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-21-am.jpg",
+   "text": "Yangi yilga 10 kun qoldi. Yanvarda yozilgan sport zalim hali ham meni kutyapti. Sizni nima kutyapti?",
+   "media_id": "18025617338950360",
+   "posted_at": "2026-12-21T09:16+05:00"
+  },
   {
    "file": "stories/2026-12-20-pm.jpg",
    "text": "Yakshanba, kech soat 8. Dam olish kuni tugadi. Dam olish esa hali boshlanmadi.",
