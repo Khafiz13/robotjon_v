@@ -1,0 +1,119 @@
+{
+ "slug": "007-hr",
+ "kasb": "HR",
+ "title": [
+  "HRning",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: HR",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... eych-ar!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "HR"
+  },
+  "O": {
+   "name": "Madina",
+   "role": "Yangi xodim",
+   "avatar": "O"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "09:30",
+   "lines": [
+    "ishga olindimmi?",
+    "oylik qancha bo'ladi?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "09:31",
+   "lines": [
+    "bizda oylik asosiysi emas",
+    "biz bitta katta oilamiz"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "09:31",
+   "lines": [
+    "dam olish kuni bormi?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "09:32",
+   "lines": [
+    "oiladan ham",
+    "dam olinadimi?"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "card",
+   "text": "1 OYDAN KEYIN"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "18:40",
+   "lines": [
+    "oyligim tushmadi-ku?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "18:41",
+   "lines": [
+    "oilada ham",
+    "pul so'raladimi?"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "18:41",
+   "lines": [
+    "tushunarli",
+    "unda men ketdim"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "18:42",
+   "lines": [
+    "oilani tashlab-a?!"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "18:42",
+   "lines": [
+    "ha, ajrashyapman",
+    "mol-mulkning",
+    "yarmi meniki"
+   ]
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "HR do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "keyingi kasb ertalab"
+ ],
+ "caption": "HR: \"Bizda oylik asosiysi emas, biz bitta oilamiz\" 🤝\nMadina bahslashmadi. Bir oy kutdi, keyin oilaviy yo'l bilan hal qildi 🙂\n\nSizga ham ishda \"biz oilamiz\" deyishganmi? Izohda yozing 👇\n\n#robotjon #uzbek #hr #ish #oylik"
+}
