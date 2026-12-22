@@ -1,0 +1,26 @@
+{
+ "slug": "009-sotuvchi",
+ "kasb": "sotuvchi",
+ "title": ["Sotuvchining", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: SOTUVCHI",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... sotuvchi!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Sotuvchi"},
+  "D": {"name": "Dilfuza opa", "role": "Mijoz", "avatar": "D"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "D", "time": "10:15", "lines": ["assalomu alaykum", "kurtka narxi qancha?"]},
+  {"type": "msg", "who": "R", "time": "10:15", "lines": ["450 ming so'm"], "mood": "xursand"},
+  {"type": "msg", "who": "D", "time": "10:16", "lines": ["300 ga bering", "doimiy mijozingizman"]},
+  {"type": "msg", "who": "R", "time": "10:16", "lines": ["birinchi marta", "yozyapsiz-ku"], "mood": "hayron"},
+  {"type": "msg", "who": "D", "time": "10:17", "lines": ["shuning uchun-da", "birinchisiga chegirma"]},
+  {"type": "msg", "who": "R", "time": "10:18", "lines": ["mayli, 400", "oxirgi narx"], "mood": "charchagan"},
+  {"type": "msg", "who": "D", "time": "10:18", "lines": ["350, dostavka bepul", "bitta sharf sovg'a"]},
+  {"type": "card", "text": "30 DAQIQADAN KEYIN"},
+  {"type": "msg", "who": "R", "time": "10:48", "lines": ["mayli, 350", "dostavka bepul", "sharf ham sizga"], "mood": "charchagan"},
+  {"type": "msg", "who": "D", "time": "10:49", "lines": ["zo'r! qo'shnim ham oladi", "ikkitasini 500 ga", "berasizmi?"]},
+  {"type": "punch"}
+ ],
+ "cta": ["Sotuvchi do'stlaringizga yuboring", "va OBUNA bo'ling", "keyingi kasb ertalab"],
+ "caption": "Mijoz: \"Doimiy mijozingizman, arzonroq bering\" 🧥\nSotuvchi bahslashdi, yon berdi, yana yon berdi... 🙂\n\nSiz savdolashasizmi yoki aytilgan narxga olasizmi? Izohda yozing 👇\n\n#robotjon #uzbek #sotuvchi #bozor #savdo"
+}
