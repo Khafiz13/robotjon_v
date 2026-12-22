@@ -1,0 +1,25 @@
+{
+ "slug": "008-kuryer",
+ "kasb": "kuryer",
+ "title": ["Kuryerning", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: KURYER",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... kuryer!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Kuryer"},
+  "K": {"name": "Gulnora opa", "role": "Mijoz", "avatar": "K"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "K", "time": "13:05", "lines": ["kuryer, qayerdasiz?", "1 soatdan beri kutyapman"]},
+  {"type": "msg", "who": "R", "time": "13:06", "lines": ["uyingiz oldidaman", "lift ishlamayapti"], "mood": "charchagan"},
+  {"type": "msg", "who": "K", "time": "13:06", "lines": ["9-qavat, zinadan chiqing", "sport bo'ladi sizga"]},
+  {"type": "msg", "who": "R", "time": "13:07", "lines": ["g'amxo'rligingiz uchun", "rahmat"], "mood": "hayron"},
+  {"type": "card", "text": "15 DAQIQADAN KEYIN"},
+  {"type": "msg", "who": "R", "time": "13:22", "lines": ["9-qavatdaman", "eshikni oching"], "mood": "charchagan"},
+  {"type": "msg", "who": "K", "time": "13:22", "lines": ["voy, kechirasiz", "men 1-qavatdaman", "manzilni xato yozibman"]},
+  {"type": "msg", "who": "R", "time": "13:23", "lines": ["yaxshi...", "pastga tushyapman"], "mood": "jahli_chiqqan"},
+  {"type": "msg", "who": "K", "time": "13:23", "lines": ["baribir tushyapsiz-ku", "eshik oldidagi musorni", "ham olib tushing"]},
+  {"type": "punch"}
+ ],
+ "cta": ["Kuryer do'stlaringizga yuboring", "va OBUNA bo'ling", "ertaga yangi kasb"],
+ "caption": "Mijoz: \"Lift ishlamasa zinadan chiqing, sport bo'ladi\" 📦\nKuryer bahslashmadi. 9-qavatga chiqdi... keyin bilib qoldi 🙂\n\nSiz ham manzilni xato yozib kuryerni qiynaganmisiz? Izohda yozing 👇\n\n#robotjon #uzbek #kuryer #dostavka #toshkent"
+}
