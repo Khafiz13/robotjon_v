@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "011-call-markaz",
+   "kasb": "call-markaz operatori",
+   "status": "posted",
+   "media_id": "18139005821497806",
+   "posted_at": "2026-12-23T19:31+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "Mijoz: \"Internet yo'q, ertaga hisobot topshiraman!\" 📡\nOperator routerni ham, rozetkani ham tekshirtirdi. Sabab esa boshqa joyda ekan 🙂\n\nSiz ham internet uchun operatorga yozganmisiz? Izohda yozing 👇\n\n#robotjon #uzbek #callcenter #operator #internet"
+  },
+  {
    "slug": "010-fitnes-trener",
    "kasb": "fitnes-trener",
    "status": "posted",
@@ -250,6 +260,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-23-pm.jpg",
+   "text": "Chorshanba kechqurun. Haftaning yarmi o'tdi. Yarmi esa hali oldinda. Juma kunigacha nechta uyqu qoldi?",
+   "media_id": "17888967060524299",
+   "posted_at": "2026-12-23T19:31+05:00"
+  },
   {
    "file": "stories/2026-12-23-am.jpg",
    "text": "Chorshanba ertalab. Yangi yilga 8 kun qoldi. Sovg'alar ro'yxati tayyor. Sovg'alar esa yo'q. Siz kimga nima olasiz?",
