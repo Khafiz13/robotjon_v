@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "010-fitnes-trener",
+   "kasb": "fitnes-trener",
+   "status": "posted",
+   "media_id": "18036828071683887",
+   "posted_at": "2026-12-23T09:22+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "Mijoz: \"Yangi yilga ko'ylak oldim, atayin kichigini\" 👗\nTrener zalga chaqirdi. Mijozda esa to'y, osh, korporativ... 🙂\n\nSiz ham \"dushanbadan boshlayman\" deganmisiz? Izohda yozing 👇\n\n#robotjon #uzbek #fitnes #trener #sport"
+  },
+  {
    "slug": "009-sotuvchi",
    "kasb": "sotuvchi",
    "status": "posted",
@@ -229,6 +239,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-23-am.jpg",
+   "text": "Chorshanba ertalab. Yangi yilga 8 kun qoldi. Sovg'alar ro'yxati tayyor. Sovg'alar esa yo'q. Siz kimga nima olasiz?",
+   "media_id": "18132289240896937",
+   "posted_at": "2026-12-23T09:22+05:00"
+  },
   {
    "file": "stories/2026-12-22-pm.jpg",
    "text": "Seshanba kechqurun. Ish tugadi. Ish chatlari esa tugamadi. Telefoningizda nechta ish chati bor?",
