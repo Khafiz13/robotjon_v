@@ -1,0 +1,26 @@
+{
+ "slug": "011-call-markaz",
+ "kasb": "call-markaz operatori",
+ "title": ["Operatorning", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: OPERATOR",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... call-markaz operatori!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Operator"},
+  "K": {"name": "Gulnora opa", "role": "Mijoz", "avatar": "K"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "K", "time": "21:40", "lines": ["salom, internet yo'q!", "ertaga hisobot topshiraman"]},
+  {"type": "msg", "who": "R", "time": "21:41", "lines": ["salom! routerni", "o'chirib-yoqib ko'ring"], "mood": "xursand"},
+  {"type": "msg", "who": "K", "time": "21:43", "lines": ["5 marta bosdim", "chirog'i umuman yonmayapti"]},
+  {"type": "msg", "who": "R", "time": "21:43", "lines": ["rozetkaga ulanganmi?"], "mood": "hayron"},
+  {"type": "msg", "who": "K", "time": "21:44", "lines": ["meni nima deb o'ylaysiz?", "albatta ulangan!"]},
+  {"type": "msg", "who": "R", "time": "21:45", "lines": ["kechirasiz", "liniyani tekshiraman"], "mood": "charchagan"},
+  {"type": "card", "text": "15 DAQIQADAN KEYIN"},
+  {"type": "msg", "who": "R", "time": "22:00", "lines": ["liniya joyida", "uyingizda svet bormi?"], "mood": "hayron"},
+  {"type": "msg", "who": "K", "time": "22:01", "lines": ["svet 2 soatdan beri yo'q", "buning nima aloqasi bor?"]},
+  {"type": "msg", "who": "R", "time": "22:01", "lines": ["hech qanaqa aloqasi yo'q", "yaxshi dam oling"], "mood": "jahli_chiqqan"},
+  {"type": "punch"}
+ ],
+ "cta": ["Operator do'stlaringizga yuboring", "va OBUNA bo'ling", "keyingi kasb ertalab"],
+ "caption": "Mijoz: \"Internet yo'q, ertaga hisobot topshiraman!\" 📡\nOperator routerni ham, rozetkani ham tekshirtirdi. Sabab esa boshqa joyda ekan 🙂\n\nSiz ham internet uchun operatorga yozganmisiz? Izohda yozing 👇\n\n#robotjon #uzbek #callcenter #operator #internet"
+}
