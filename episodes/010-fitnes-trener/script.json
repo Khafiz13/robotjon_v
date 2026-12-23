@@ -1,0 +1,26 @@
+{
+ "slug": "010-fitnes-trener",
+ "kasb": "fitnes-trener",
+ "title": ["Fitnes-trenerning", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: FITNES-TRENER",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... fitnes-trener!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Fitnes-trener"},
+  "O": {"name": "Nilufar", "role": "Mijoz", "avatar": "O"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "O", "time": "08:05", "lines": ["trener, salom!", "yangi yilga ko'ylak oldim", "atayin 1 o'lcham kichik"]},
+  {"type": "msg", "who": "R", "time": "08:06", "lines": ["8 kun qoldi-ku", "nega kichigini?"], "mood": "hayron"},
+  {"type": "msg", "who": "O", "time": "08:06", "lines": ["motivatsiya uchun", "bugundan boshlayman!"]},
+  {"type": "msg", "who": "R", "time": "08:07", "lines": ["zo'r! 18:00 da zalga", "kechqurun yengil ovqat"], "mood": "xursand"},
+  {"type": "msg", "who": "O", "time": "08:09", "lines": ["bugun dugonamning to'yi", "ertaga xolamnikida osh", "indinga korporativ"]},
+  {"type": "msg", "who": "R", "time": "08:10", "lines": ["tushunarli", "yanvardan boshlaymiz"], "mood": "charchagan"},
+  {"type": "card", "text": "1 HAFTADAN KEYIN"},
+  {"type": "msg", "who": "O", "time": "09:12", "lines": ["trener, yaxshi xabar!", "ko'ylakka sig'dim!"]},
+  {"type": "msg", "who": "R", "time": "09:12", "lines": ["qoyil! qanday qilib?"], "mood": "hayron"},
+  {"type": "msg", "who": "O", "time": "09:13", "lines": ["do'konga qaytardim", "2 o'lcham kattasini oldim"]},
+  {"type": "punch"}
+ ],
+ "cta": ["Fitnes-trener do'stlaringizga yuboring", "va OBUNA bo'ling", "keyingi kasb kechqurun"],
+ "caption": "Mijoz: \"Yangi yilga ko'ylak oldim, atayin kichigini\" 👗\nTrener zalga chaqirdi. Mijozda esa to'y, osh, korporativ... 🙂\n\nSiz ham \"dushanbadan boshlayman\" deganmisiz? Izohda yozing 👇\n\n#robotjon #uzbek #fitnes #trener #sport"
+}
