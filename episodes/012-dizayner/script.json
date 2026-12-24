@@ -1,0 +1,114 @@
+{
+ "slug": "012-dizayner",
+ "kasb": "dizayner",
+ "title": [
+  "Dizaynerning",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: DIZAYNER",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... dizayner!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Dizayner"
+  },
+  "S": {
+   "name": "Bahrom aka",
+   "role": "Mijoz",
+   "avatar": "S"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "10:05",
+   "lines": [
+    "uka, salom!",
+    "qizimning to'yiga",
+    "taklifnoma kerak"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:06",
+   "lines": [
+    "albatta! 300 ming,",
+    "2 kunda tayyor"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "10:07",
+   "lines": [
+    "300?! jiyanim telefonda",
+    "5 daqiqada qiladi"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "10:08",
+   "lines": [
+    "jiyanim band, sen qil",
+    "tanish-ku, 150 beraman"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:09",
+   "lines": [
+    "mayli, aka",
+    "bugun boshlayman"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "card",
+   "text": "1 HAFTADAN KEYIN"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "18:20",
+   "lines": [
+    "8-variant ham yoqmadi",
+    "1-variantni qaytar"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "18:21",
+   "lines": [
+    "1-variantni o'zingiz",
+    "\"xunuk\" degandingiz-ku"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "18:22",
+   "lines": [
+    "endi yoqdi! hisob-kitob:",
+    "sen 150 ming olasan",
+    "to'yonang 200 ming",
+    "50 ming qarzsan, uka"
+   ]
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "Dizayner do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "keyingi kasb kechqurun"
+ ],
+ "caption": "Mijoz: \"Qizimning to'yiga taklifnoma kerak, tanish-ku\" 💌\nDizayner 8 ta variant chizdi. Hisob-kitob esa to'yda bo'ladigan bo'ldi 🙂\n\nSizdan ham \"tanish-ku\" deb arzonga ish so'rashganmi? Izohda yozing 👇\n\n#robotjon #uzbek #dizayner #toy #taklifnoma"
+}
