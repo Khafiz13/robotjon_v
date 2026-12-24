@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "012-dizayner",
+   "kasb": "dizayner",
+   "status": "posted",
+   "media_id": "18135545308625823",
+   "posted_at": "2026-12-24T09:30+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "Mijoz: \"Qizimning to'yiga taklifnoma kerak, tanish-ku\" 💌\nDizayner 8 ta variant chizdi. Hisob-kitob esa to'yda bo'ladigan bo'ldi 🙂\n\nSizdan ham \"tanish-ku\" deb arzonga ish so'rashganmi? Izohda yozing 👇\n\n#robotjon #uzbek #dizayner #toy #taklifnoma"
+  },
+  {
    "slug": "011-call-markaz",
    "kasb": "call-markaz operatori",
    "status": "posted",
@@ -271,6 +281,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-24-am.jpg",
+   "text": "Yil oxiri: hamma hisobot topshiryapti. Men esa o'zimga hisobot berolmayapman. Siz bu yil nimaga ulgurdingiz?",
+   "media_id": "18047887310841792",
+   "posted_at": "2026-12-24T09:30+05:00"
+  },
   {
    "file": "stories/2026-12-23-pm.jpg",
    "text": "Chorshanba kechqurun. Haftaning yarmi o'tdi. Yarmi esa hali oldinda. Juma kunigacha nechta uyqu qoldi?",
