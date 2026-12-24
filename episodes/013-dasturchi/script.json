@@ -1,0 +1,25 @@
+{
+ "slug": "013-dasturchi",
+ "kasb": "dasturchi",
+ "title": ["Dasturchining", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: DASTURCHI",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... dasturchi!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Dasturchi"},
+  "K": {"name": "Saodat xola", "role": "Xola", "avatar": "K"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "K", "time": "19:05", "lines": ["jiyan, salom!", "sen kompyuterchisan-a?"]},
+  {"type": "msg", "who": "R", "time": "19:06", "lines": ["dasturchiman, xola"], "mood": "hayron"},
+  {"type": "msg", "who": "K", "time": "19:07", "lines": ["baribir. telefonim", "qotib qoldi, tez kel"]},
+  {"type": "msg", "who": "K", "time": "19:08", "lines": ["yo'l-yo'lakay printerni,", "televizorni ham ko'r"]},
+  {"type": "msg", "who": "R", "time": "19:09", "lines": ["xola, men dastur", "yozaman, usta emasman"], "mood": "charchagan"},
+  {"type": "msg", "who": "K", "time": "19:10", "lines": ["4 yil o'qiding-ku!", "onang hammaga maqtagan"]},
+  {"type": "card", "text": "4 SOATDAN KEYIN"},
+  {"type": "msg", "who": "R", "time": "23:40", "lines": ["telefon, printer, TV...", "hammasi ishlayapti!"], "mood": "xursand"},
+  {"type": "msg", "who": "K", "time": "23:41", "lines": ["barakalla, jiyan!", "mahalla chatiga", "raqamingni tashladim:", "\"tekin usta bor\" deb"]},
+  {"type": "punch"}
+ ],
+ "cta": ["Dasturchi do'stlaringizga yuboring", "va OBUNA bo'ling", "keyingi kasb ertalab"],
+ "caption": "Xola: \"Sen kompyuterchisan-a? Telefonim qotib qoldi\" 📱\nDasturchi \"men usta emasman\" dedi. Lekin 4 yil o'qigani bor-da 🙂\n\nSizni ham qarindoshlar \"tekin usta\" deb chaqirishadimi? Izohda yozing 👇\n\n#robotjon #uzbek #dasturchi #programmist #qarindoshlar"
+}
