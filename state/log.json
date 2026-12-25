@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "014-buxgalter",
+   "kasb": "buxgalter",
+   "status": "posted",
+   "media_id": "18583779337078499",
+   "posted_at": "2026-12-25T09:28+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "Rahbar: \"Sen bo'lmasang, firma yopilardi!\" 📊\nBuxgalter 3 kun uxlamay yillik hisobotni topshirdi. Mukofot ham va'da qilindi... 🙂\n\nSizga ishda yangi yilga nima sovg'a qilishgan? Izohda yozing 👇\n\n#robotjon #uzbek #buxgalter #hisobot #yangiyil"
+  },
+  {
    "slug": "013-dasturchi",
    "kasb": "dasturchi",
    "status": "posted",
@@ -313,6 +323,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-25-am.jpg",
+   "text": "Juma ertalab. Hamma «bugun erta ketaman» deydi. 17:55 da esa rahbar: «5 daqiqaga kirib chiq». Sizda ham shunaqami?",
+   "media_id": "18115019531179396",
+   "posted_at": "2026-12-25T09:28+05:00"
+  },
   {
    "file": "stories/2026-12-24-pm.jpg",
    "text": "Yangi yilga 7 kun qoldi. Dasturxonga 12 xil salat rejalashtirildi. Hammasi baribir Olivye. Sizda qaysi salat bo'lmasa bo'lmaydi?",
