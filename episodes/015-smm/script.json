@@ -1,0 +1,25 @@
+{
+ "slug": "015-smm",
+ "kasb": "SMM-mutaxassis",
+ "title": ["SMM-chining", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: SMM-MUTAXASSIS",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... SMM-mutaxassis!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "SMM-mutaxassis"},
+  "K": {"name": "Oyijon", "role": "Ona", "avatar": "K"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "K", "time": "20:10", "lines": ["o'g'lim, mehmonlar", "so'rayapti, ishing", "nima deb aytay?"]},
+  {"type": "msg", "who": "R", "time": "20:11", "lines": ["SMM-mutaxassisman,", "oyijon"], "mood": "xursand"},
+  {"type": "msg", "who": "K", "time": "20:11", "lines": ["bu nima degani?", "oddiyroq tushuntir"]},
+  {"type": "msg", "who": "R", "time": "20:12", "lines": ["kun bo'yi instagramda", "o'tiraman. pulini", "to'lashadi"], "mood": "xursand"},
+  {"type": "msg", "who": "K", "time": "20:12", "lines": ["instagramda o'tirsang", "pul berisharkanmi?", "hazillashma, bolam"]},
+  {"type": "card", "text": "ERTASI KUNI"},
+  {"type": "msg", "who": "R", "time": "18:40", "lines": ["oyijon, mehmonlarga", "SMM deb aytdingizmi?"], "mood": "hayron"},
+  {"type": "msg", "who": "K", "time": "18:41", "lines": ["yo'q, uyalib qoldim"]},
+  {"type": "msg", "who": "K", "time": "18:41", "lines": ["taksist deb aytdim.", "hech bo'lmasa odamga", "o'xshagan kasb"]},
+  {"type": "punch"}
+ ],
+ "cta": ["SMM-chi do'stlaringizga yuboring", "va OBUNA bo'ling", "keyingi kasb ertalab"],
+ "caption": "Ona: \"O'g'lim, mehmonlar so'rayapti, ishing nima deb aytay?\" 📱\nSMM-mutaxassis kasbini oyisiga oddiy tilda tushuntirdi. Oyisi tushundi... o'zicha 🙂\n\nOta-onangiz sizning kasbingizni tushunadimi? Izohda yozing 👇\n\n#robotjon #uzbek #smm #instagram #onalar"
+}
