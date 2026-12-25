@@ -1,0 +1,25 @@
+{
+ "slug": "014-buxgalter",
+ "kasb": "buxgalter",
+ "title": ["Buxgalterning", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: BUXGALTER",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... buxgalter!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Buxgalter"},
+  "S": {"name": "Rustam aka", "role": "Rahbar", "avatar": "S"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "S", "time": "17:55", "lines": ["Robotjon, yillik", "hisobot qalay?"]},
+  {"type": "msg", "who": "R", "time": "17:56", "lines": ["tayyor, aka!", "3 kun uxlamay qildim"], "mood": "charchagan"},
+  {"type": "msg", "who": "S", "time": "17:57", "lines": ["barakalla! sen", "bo'lmasang, firma", "allaqachon yopilardi"]},
+  {"type": "msg", "who": "R", "time": "17:58", "lines": ["unda... bu yil", "mukofot bo'ladimi?"], "mood": "hayron"},
+  {"type": "msg", "who": "S", "time": "17:59", "lines": ["albatta! yangi yilda", "katta sovg'a bor"]},
+  {"type": "card", "text": "1-YANVAR, 09:00"},
+  {"type": "msg", "who": "R", "time": "09:01", "lines": ["aka, bayram bilan!", "sovg'a nima ekan?"], "mood": "xursand"},
+  {"type": "msg", "who": "S", "time": "09:02", "lines": ["devoriy kalendar!", "2027-yil uchun"]},
+  {"type": "msg", "who": "S", "time": "09:02", "lines": ["shanbalarni o'zim", "qizil ruchkada", "o'chirib chiqdim"]},
+  {"type": "punch"}
+ ],
+ "cta": ["Buxgalter do'stlaringizga yuboring", "va OBUNA bo'ling", "ertaga yangi kasb"],
+ "caption": "Rahbar: \"Sen bo'lmasang, firma yopilardi!\" 📊\nBuxgalter 3 kun uxlamay yillik hisobotni topshirdi. Mukofot ham va'da qilindi... 🙂\n\nSizga ishda yangi yilga nima sovg'a qilishgan? Izohda yozing 👇\n\n#robotjon #uzbek #buxgalter #hisobot #yangiyil"
+}
