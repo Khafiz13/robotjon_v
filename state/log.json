@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "015-smm",
+   "kasb": "SMM-mutaxassis",
+   "status": "posted",
+   "media_id": "18041325134884958",
+   "posted_at": "2026-12-25T19:25+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "Ona: \"O'g'lim, mehmonlar so'rayapti, ishing nima deb aytay?\" 📱\nSMM-mutaxassis kasbini oyisiga oddiy tilda tushuntirdi. Oyisi tushundi... o'zicha 🙂\n\nOta-onangiz sizning kasbingizni tushunadimi? Izohda yozing 👇\n\n#robotjon #uzbek #smm #instagram #onalar"
+  },
+  {
    "slug": "014-buxgalter",
    "kasb": "buxgalter",
    "status": "posted",
@@ -334,6 +344,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-25-pm.jpg",
+   "text": "Juma kechqurun. Ikki kun dam! Mening rejam: uxlash. Oyimning rejasi: bozor, tozalash, mehmon. Kimniki yutadi?",
+   "media_id": "18123864880799641",
+   "posted_at": "2026-12-25T19:25+05:00"
+  },
   {
    "file": "stories/2026-12-25-am.jpg",
    "text": "Juma ertalab. Hamma «bugun erta ketaman» deydi. 17:55 da esa rahbar: «5 daqiqaga kirib chiq». Sizda ham shunaqami?",
