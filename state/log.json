@@ -3,9 +3,9 @@
   {
    "slug": "017-usta",
    "kasb": "usta",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null,
+   "status": "posted",
+   "media_id": "18023860592979283",
+   "posted_at": "2026-12-26T19:24+05:00",
    "stats": null,
    "format": "reel",
    "caption": "Mijoz: \"Shoshilinch! Ikki baravar to'layman!\" 🎄\nUsta kechasi soat 10 da yo'lga chiqdi. Archa chiroqlari ham yondi... 🙂\n\nSizga ham \"keyin beraman\" deb pul qoldirishganmi? Izohda yozing 👇\n\n#robotjon #uzbek #usta #elektrik #yangiyil"
@@ -386,6 +386,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-26-pm.jpg",
+   "text": "Robotjon fakti: «Yangi yildan boshlayman» degan reja odatda 2-yanvargacha yashaydi. Siz nimani boshlamoqchisiz?",
+   "media_id": "18152586397573394",
+   "posted_at": "2026-12-26T19:24+05:00"
+  },
   {
    "file": "stories/2026-12-26-am.jpg",
    "text": "Shanba ertalab. Budilnik o'chiq. Organizm esa baribir 6:30 da uyg'ondi. Sizda ham shunaqami?",
