@@ -1,0 +1,25 @@
+{
+ "slug": "017-usta",
+ "kasb": "usta",
+ "title": ["Ustaning", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: USTA",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... usta!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Elektrik usta"},
+  "S": {"name": "Baxtiyor aka", "role": "Mijoz", "avatar": "S"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "S", "time": "21:40", "lines": ["usta, shoshilinch!", "archa chiroqlari", "yonmay qoldi"]},
+  {"type": "msg", "who": "R", "time": "21:41", "lines": ["aka, soat 10 bo'ldi.", "ertaga kelsam-chi?"], "mood": "charchagan"},
+  {"type": "msg", "who": "S", "time": "21:41", "lines": ["ertaga mehmon keladi!", "ikki baravar to'layman"]},
+  {"type": "msg", "who": "R", "time": "21:42", "lines": ["xo'p aka,", "20 daqiqada boraman"], "mood": "xursand"},
+  {"type": "card", "text": "20 DAQIQADAN KEYIN"},
+  {"type": "msg", "who": "R", "time": "22:05", "lines": ["aka, chiroqlar butun.", "vilkasi rozetkaga", "ulanmagan ekan"], "mood": "hayron"},
+  {"type": "msg", "who": "S", "time": "22:06", "lines": ["voy, usta zo'r!", "pulini ikki baravar,", "aytganimdek..."]},
+  {"type": "msg", "who": "S", "time": "22:06", "lines": ["kelasi yil beraman"]},
+  {"type": "msg", "who": "R", "time": "22:07", "lines": ["aka, o'tgan yil ham", "shunaqa degandingiz"], "mood": "jahli_chiqqan"},
+  {"type": "punch"}
+ ],
+ "cta": ["Usta do'stlaringizga yuboring", "va OBUNA bo'ling", "keyingi kasb ertalab"],
+ "caption": "Mijoz: \"Shoshilinch! Ikki baravar to'layman!\" 🎄\nUsta kechasi soat 10 da yo'lga chiqdi. Archa chiroqlari ham yondi... 🙂\n\nSizga ham \"keyin beraman\" deb pul qoldirishganmi? Izohda yozing 👇\n\n#robotjon #uzbek #usta #elektrik #yangiyil"
+}
