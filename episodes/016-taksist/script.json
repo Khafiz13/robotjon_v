@@ -1,0 +1,24 @@
+{
+ "slug": "016-taksist",
+ "kasb": "taksist",
+ "title": ["Taksistning", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: TAKSIST",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... taksist!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Taksist"},
+  "K": {"name": "Nodira opa", "role": "Yo'lovchi", "avatar": "K"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "K", "time": "06:10", "lines": ["ukajon, Samarqandga", "bitta joy kerak.", "yukim yo'q, bitta sumka"]},
+  {"type": "msg", "who": "R", "time": "06:11", "lines": ["xo'p opa, soat 7 da", "podyezd oldidaman"], "mood": "xursand"},
+  {"type": "card", "text": "SOAT 7:00"},
+  {"type": "msg", "who": "R", "time": "07:02", "lines": ["opa, keldim.", "chiqavering"], "mood": "xursand"},
+  {"type": "msg", "who": "K", "time": "07:03", "lines": ["ukajon, tushib", "yordam berib yuboring"]},
+  {"type": "msg", "who": "K", "time": "07:04", "lines": ["bitta sumka,", "ikki qop kartoshka", "va bitta qo'y"]},
+  {"type": "msg", "who": "R", "time": "07:04", "lines": ["opa, qo'y?!", "tirikmi?!"], "mood": "hayron"},
+  {"type": "msg", "who": "K", "time": "07:05", "lines": ["xavotir olmang,", "u ham orqada o'tiradi.", "joyini to'laganman"]},
+  {"type": "punch"}
+ ],
+ "cta": ["Taksist do'stlaringizga yuboring", "va OBUNA bo'ling", "ertaga yangi kasb"],
+ "caption": "Yo'lovchi: \"Yukim yo'q, bitta sumka xolos\" 🚕\nTaksist ertalab 7 da podyezd oldida kutdi. Sumka rostdan ham bitta ekan... 🙂\n\nSiz taksida eng g'alati nima olib ketgansiz? Izohda yozing 👇\n\n#robotjon #uzbek #taksist #samarqand #taksi"
+}
