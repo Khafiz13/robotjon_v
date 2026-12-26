@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "016-taksist",
+   "kasb": "taksist",
+   "status": "posted",
+   "media_id": "17982025647177722",
+   "posted_at": "2026-12-26T09:25+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "Yo'lovchi: \"Yukim yo'q, bitta sumka xolos\" 🚕\nTaksist ertalab 7 da podyezd oldida kutdi. Sumka rostdan ham bitta ekan... 🙂\n\nSiz taksida eng g'alati nima olib ketgansiz? Izohda yozing 👇\n\n#robotjon #uzbek #taksist #samarqand #taksi"
+  },
+  {
    "slug": "015-smm",
    "kasb": "SMM-mutaxassis",
    "status": "posted",
@@ -354,6 +364,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-26-am.jpg",
+   "text": "Shanba ertalab. Budilnik o'chiq. Organizm esa baribir 6:30 da uyg'ondi. Sizda ham shunaqami?",
+   "media_id": "18125580551050126",
+   "posted_at": "2026-12-26T09:25+05:00"
+  },
   {
    "file": "stories/2026-12-25-pm.jpg",
    "text": "Juma kechqurun. Ikki kun dam! Mening rejam: uxlash. Oyimning rejasi: bozor, tozalash, mehmon. Kimniki yutadi?",
