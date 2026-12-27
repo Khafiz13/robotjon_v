@@ -1,0 +1,111 @@
+{
+ "slug": "019-bank-operatori",
+ "kasb": "bank operatori",
+ "title": [
+  "Bank operatorining",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: BANK OPERATORI",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... bank operatori!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Bank operatori"
+  },
+  "S": {
+   "name": "Baxtiyor aka",
+   "role": "Mijoz",
+   "avatar": "S"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "09:02",
+   "lines": [
+    "assalomu alaykum!",
+    "kartamdan 87 ming",
+    "o'zi yechilib ketdi!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "09:03",
+   "lines": [
+    "hozir tekshiraman,",
+    "bir daqiqa"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "09:05",
+   "lines": [
+    "to'lov: «Lavash markaz»",
+    "kecha, soat 02:14"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "09:05",
+   "lines": [
+    "men kechasi uxlayman!",
+    "bu firibgarlar"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "09:06",
+   "lines": [
+    "3 ta lavash,",
+    "ikki karra pishloq.",
+    "manzil: sizning uy"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "09:06",
+   "lines": [
+    "uka...",
+    "xotinimga aytmang"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "09:07",
+   "lines": [
+    "kech qoldingiz"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "09:07",
+   "lines": [
+    "u kishi ertalab yozdi:",
+    "«erim parhezda,",
+    "kartasini bloklang»"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "Bank operatori do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "keyingi kasb ertalab"
+ ],
+ "caption": "Mijoz bankka yozdi: \"kartamdan pul o'zi yechildi!\" 😳\nBank operatori tekshirdi... va hammasini topdi 🙂\n\nSizda ham karta \"o'zi\" bo'shab qolganmi? Izohda yozing 👇\n\n#robotjon #uzbek #bank #karta #toshkent"
+}
