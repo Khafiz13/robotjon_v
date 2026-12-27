@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "018-mobilograf",
+   "kasb": "mobilograf",
+   "status": "posted",
+   "media_id": "17932667214437934",
+   "posted_at": "2026-12-27T09:17+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "To'y o'tdi. Endi eng qiziq qismi boshlandi — montaj 🎬\nKuyovning onasi bitta \"kichkina\" iltimos bilan yozdi... 🙂\n\nSizning to'yingizda ham qarindoshlar shunaqa bahslashganmi? Izohda yozing 👇\n\n#robotjon #uzbek #mobilograf #toy #toyvideo"
+  },
+  {
    "slug": "017-usta",
    "kasb": "usta",
    "status": "posted",
@@ -396,6 +406,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-27-am.jpg",
+   "text": "Yangi yilga 4 kun qoldi. Sovg'a ro'yxati: 15 kishi. Byudjet: 1 kishilik. Siz kimga sovg'a olasiz?",
+   "media_id": "18034024559925291",
+   "posted_at": "2026-12-27T09:17+05:00"
+  },
   {
    "file": "stories/2026-12-26-pm.jpg",
    "text": "Robotjon fakti: «Yangi yildan boshlayman» degan reja odatda 2-yanvargacha yashaydi. Siz nimani boshlamoqchisiz?",
