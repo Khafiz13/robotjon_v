@@ -1,0 +1,121 @@
+{
+ "slug": "018-mobilograf",
+ "kasb": "mobilograf",
+ "title": [
+  "Mobilografning",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: MOBILOGRAF",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... mobilograf!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "To'y mobilografi"
+  },
+  "K": {
+   "name": "Muhabbat opa",
+   "role": "Kuyovning onasi",
+   "avatar": "K"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "10:12",
+   "lines": [
+    "uka, to'y videosini",
+    "ko'rdim. bitta",
+    "iltimosim bor"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "10:13",
+   "lines": [
+    "men 3 daqiqa chiqibman.",
+    "kelinning onasi esa",
+    "20 daqiqa!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:14",
+   "lines": [
+    "opa, u kishi",
+    "2 soat raqsga",
+    "tushdilar-da"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "10:14",
+   "lines": [
+    "meni ko'proq qo'shing,",
+    "uni qisqartiring"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:15",
+   "lines": [
+    "opa, video tayyor.",
+    "qayta montaj qilsam",
+    "yana bir hafta"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "10:15",
+   "lines": [
+    "ikki baravar",
+    "to'layman!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:16",
+   "lines": [
+    "opa, kelinning onasi",
+    "ertalab xuddi",
+    "shuni yozdilar"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:16",
+   "lines": [
+    "u kishi uch",
+    "baravar beryaptilar"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "10:17",
+   "lines": [
+    "to'rt baravar!!!"
+   ]
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "Mobilograf do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "ertaga yangi kasb"
+ ],
+ "caption": "To'y o'tdi. Endi eng qiziq qismi boshlandi — montaj 🎬\nKuyovning onasi bitta \"kichkina\" iltimos bilan yozdi... 🙂\n\nSizning to'yingizda ham qarindoshlar shunaqa bahslashganmi? Izohda yozing 👇\n\n#robotjon #uzbek #mobilograf #toy #toyvideo"
+}
