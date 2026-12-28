@@ -1,0 +1,122 @@
+{
+ "slug": "021-kuryer",
+ "kasb": "kuryer",
+ "title": [
+  "Kuryerning",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: KURYER",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... kuryer!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Kuryer"
+  },
+  "S": {
+   "name": "Sardor",
+   "role": "Mijoz (Moskva)",
+   "avatar": "S"
+  },
+  "Q": {
+   "name": "Karima opa",
+   "role": "Sardorning oyisi",
+   "avatar": "Q"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "23:05",
+   "lines": [
+    "aka, buyurtma oyimga",
+    "gul va tort, Chilonzor"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "23:05",
+   "lines": [
+    "3 yildir uyga borolmadim",
+    "00:00 gacha ulgurasizmi?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "23:06",
+   "lines": [
+    "ulguraman.",
+    "kuryer so'z berdi"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "card",
+   "text": "23:52, CHILONZOR"
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "23:52",
+   "lines": [
+    "topshirdim.",
+    "oyingiz yig'lab",
+    "yubordilar"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "23:53",
+   "lines": [
+    "rahmat aka!!",
+    "biror narsa dedilarmi?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "23:53",
+   "lines": [
+    "o'zlari aytadilar.",
+    "chatga qo'shing"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "add",
+   "by": "S",
+   "who": "Q"
+  },
+  {
+   "type": "msg",
+   "who": "Q",
+   "time": "23:55",
+   "lines": [
+    "bolam, gulga rahmat"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "Q",
+   "time": "23:55",
+   "lines": [
+    "lekin kelasi yil",
+    "tort emas,",
+    "KELIN olib kel"
+   ]
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "Kuryer do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "keyingi kasb ertalab"
+ ],
+ "caption": "Yangi yil kechasi, 23:05. Moskvadan buyurtma: \"oyimga gul va tort\" 🎂\nKuryer 00:00 gacha ulgurdi... va oyidan bitta javob olib keldi 🙂\n\nSizning oyingiz bayramda nima so'raydi? Izohda yozing 👇\n\n#robotjon #uzbek #kuryer #dostavka #yangiyil"
+}
