@@ -1,0 +1,113 @@
+{
+ "slug": "020-oqituvchi",
+ "kasb": "o'qituvchi",
+ "title": [
+  "O'qituvchining",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: O'QITUVCHI",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... o'qituvchi!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "O'qituvchi"
+  },
+  "D": {
+   "name": "Dilnoza opa",
+   "role": "Jasurning onasi",
+   "avatar": "D"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "D",
+   "time": "20:14",
+   "lines": [
+    "ustoz, yangi yil bilan!",
+    "bir gap bor edi"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "D",
+   "time": "20:15",
+   "lines": [
+    "Jasurning chorak",
+    "bahosi 3 chiqibdi..."
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "20:16",
+   "lines": [
+    "ha, 4 ta uy vazifani",
+    "topshirmagan"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "D",
+   "time": "20:17",
+   "lines": [
+    "tushunaman. ertaga",
+    "kichkina sovg'a",
+    "berib yuboraman"
+   ]
+  },
+  {
+   "type": "card",
+   "text": "ERTASI KUNI, 08:30"
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "08:31",
+   "lines": [
+    "opa, sovg'a keldi.",
+    "qizil ruchka ekan"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "D",
+   "time": "08:32",
+   "lines": [
+    "ha, jurnal uchun.",
+    "3 ni 5 qilasiz-da"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "08:33",
+   "lines": [
+    "opa...",
+    "jurnal elektron-ku"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "D",
+   "time": "08:33",
+   "lines": [
+    "voy, unda",
+    "planshet berib",
+    "yuboraymi?"
+   ]
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "O'qituvchi do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "ertaga yangi kasb"
+ ],
+ "caption": "Ona: \"Jasurning chorak bahosi 3 chiqibdi...\" 📚\nKeyin ustozga yangi yil sovg'asi berib yubordi. Kichkina, dildan... 🙂\n\nSiz ustozlarga bayramda nima sovg'a qilasiz? Izohda yozing 👇\n\n#robotjon #uzbek #oqituvchi #maktab #yangiyil"
+}
