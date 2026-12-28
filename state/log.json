@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "021-kuryer",
+   "kasb": "kuryer",
+   "status": "posted",
+   "media_id": "18659706046017900",
+   "posted_at": "2026-12-28T19:31+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "Yangi yil kechasi, 23:05. Moskvadan buyurtma: \"oyimga gul va tort\" 🎂\nKuryer 00:00 gacha ulgurdi... va oyidan bitta javob olib keldi 🙂\n\nSizning oyingiz bayramda nima so'raydi? Izohda yozing 👇\n\n#robotjon #uzbek #kuryer #dostavka #yangiyil"
+  },
+  {
    "slug": "020-oqituvchi",
    "kasb": "o'qituvchi",
    "status": "posted",
@@ -460,6 +470,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-28-pm.jpg",
+   "text": "Yangi yilga 3 kun qoldi. Robotjon bu oy 21 marta ishga chiqdi. 2027-da qaysi kasbda ishlasin? Javob yozing!",
+   "media_id": "18123544070137501",
+   "posted_at": "2026-12-28T19:31+05:00"
+  },
   {
    "file": "stories/2026-12-28-am.jpg",
    "text": "Yilning oxirgi dushanbasi. Rahbar: «Yil tugaguncha hammasini yopamiz». Siz nechta ishni 2027-ga qoldirdingiz?",
