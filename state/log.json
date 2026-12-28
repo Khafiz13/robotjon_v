@@ -3,9 +3,9 @@
   {
    "slug": "020-oqituvchi",
    "kasb": "o'qituvchi",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null,
+   "status": "posted",
+   "media_id": "18114923222309813",
+   "posted_at": "2026-12-28T09:17+05:00",
    "stats": null,
    "format": "reel",
    "caption": "Ona: \"Jasurning chorak bahosi 3 chiqibdi...\" 📚\nKeyin ustozga yangi yil sovg'asi berib yubordi. Kichkina, dildan... 🙂\n\nSiz ustozlarga bayramda nima sovg'a qilasiz? Izohda yozing 👇\n\n#robotjon #uzbek #oqituvchi #maktab #yangiyil"
@@ -449,6 +449,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-28-am.jpg",
+   "text": "Yilning oxirgi dushanbasi. Rahbar: «Yil tugaguncha hammasini yopamiz». Siz nechta ishni 2027-ga qoldirdingiz?",
+   "media_id": "18656019661033556",
+   "posted_at": "2026-12-28T09:17+05:00"
+  },
   {
    "file": "stories/2026-12-27-pm.jpg",
    "text": "Yakshanba kechqurun. Tanam uyda, xayolim hali shanbada qoldi. Sizniki qayerda?",
