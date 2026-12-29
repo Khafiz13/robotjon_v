@@ -1,0 +1,27 @@
+{
+ "slug": "023-fitnes-trener",
+ "kasb": "fitnes-trener",
+ "title": ["Fitnes-trenerning", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: FITNES-TRENER",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... fitnes-trener!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Fitnes-trener"},
+  "K": {"name": "Kamola opa", "role": "Mijoz", "avatar": "K"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "K", "time": "23:10", "lines": ["trener, 1-yanvardan", "boshlayman. rostdan!"]},
+  {"type": "msg", "who": "R", "time": "23:11", "lines": ["o'tgan yili ham", "shunaqa degandingiz"], "mood": "hayron"},
+  {"type": "msg", "who": "K", "time": "23:11", "lines": ["bu safar jiddiy.", "12 oylik abonement oldim"]},
+  {"type": "msg", "who": "R", "time": "23:12", "lines": ["zo'r! 2-yanvar,", "soat 8:00 da kutaman"], "mood": "xursand"},
+  {"type": "msg", "who": "K", "time": "23:12", "lines": ["albatta! 31-da faqat", "bitta tarelka olivye"]},
+  {"type": "card", "text": "2-YANVAR, 08:30"},
+  {"type": "msg", "who": "R", "time": "08:30", "lines": ["Kamola opa,", "qayerdasiz?"], "mood": "jahli_chiqqan"},
+  {"type": "msg", "who": "K", "time": "08:41", "lines": ["trener, mehmonlar", "hali ketmadi..."]},
+  {"type": "msg", "who": "K", "time": "08:42", "lines": ["olivye ham qolgan.", "isrof qilib bo'lmaydi-ku"]},
+  {"type": "msg", "who": "R", "time": "08:42", "lines": ["qachon kelasiz?"], "mood": "charchagan"},
+  {"type": "msg", "who": "K", "time": "08:43", "lines": ["olivye tugasa.", "taxminan martda"]},
+  {"type": "punch"}
+ ],
+ "cta": ["Fitnes-trener do'stlaringizga yuboring", "va OBUNA bo'ling", "keyingi kasb ertalab"],
+ "caption": "Mijoz: \"Trener, 1-yanvardan boshlayman. Rostdan!\" 🏋️\n12 oylik abonement olindi. 2-yanvar, soat 8:00 — trener kutyapti... 🙂\n\nSiz ham \"yangi yildan boshlayman\" deganmisiz? Izohda yozing 👇\n\n#robotjon #uzbek #fitnes #sportzal #yangiyil"
+}

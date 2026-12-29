@@ -6,7 +6,17 @@
    "status": "posted",
    "media_id": "18126227818966324",
    "posted_at": "2026-12-29T09:28+05:00",
-   "stats": null,
+   "stats": {
+    "at": "2026-12-29T19:25+05:00",
+    "views": 0,
+    "reach": 0,
+    "saves": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "avg_watch_ms": 0,
+    "skip_rate": 0
+   },
    "format": "reel",
    "caption": "O'g'il: \"doktor, dadam dori ichmayapti, siz ayting\" 💊\nShifokor otani chatga qo'shdi... ota esa shart qo'ydi 🙂\n\nSizning dadangiz ham dori ichishga ko'nmaydimi? Izohda yozing 👇\n\n#robotjon #uzbek #shifokor #doktor #dadam"
   },
@@ -17,15 +27,15 @@
    "media_id": "18659706046017900",
    "posted_at": "2026-12-28T19:31+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
-    "views": 55,
-    "reach": 48,
+    "at": "2026-12-29T19:25+05:00",
+    "views": 70,
+    "reach": 61,
     "saves": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
-    "avg_watch_ms": 5695,
-    "skip_rate": 0.698
+    "avg_watch_ms": 5498,
+    "skip_rate": 0.754
    },
    "format": "reel",
    "caption": "Yangi yil kechasi, 23:05. Moskvadan buyurtma: \"oyimga gul va tort\" 🎂\nKuryer 00:00 gacha ulgurdi... va oyidan bitta javob olib keldi 🙂\n\nSizning oyingiz bayramda nima so'raydi? Izohda yozing 👇\n\n#robotjon #uzbek #kuryer #dostavka #yangiyil"
@@ -37,15 +47,15 @@
    "media_id": "18114923222309813",
    "posted_at": "2026-12-28T09:17+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
-    "views": 111,
-    "reach": 99,
+    "at": "2026-12-29T19:25+05:00",
+    "views": 112,
+    "reach": 100,
     "saves": 0,
     "shares": 0,
     "likes": 1,
     "comments": 0,
-    "avg_watch_ms": 5619,
-    "skip_rate": 0.714
+    "avg_watch_ms": 5660,
+    "skip_rate": 0.708
    },
    "format": "reel",
    "caption": "Ona: \"Jasurning chorak bahosi 3 chiqibdi...\" 📚\nKeyin ustozga yangi yil sovg'asi berib yubordi. Kichkina, dildan... 🙂\n\nSiz ustozlarga bayramda nima sovg'a qilasiz? Izohda yozing 👇\n\n#robotjon #uzbek #oqituvchi #maktab #yangiyil",
@@ -58,7 +68,7 @@
    "media_id": "18132463450799200",
    "posted_at": "2026-12-27T19:33+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
+    "at": "2026-12-29T19:25+05:00",
     "views": 129,
     "reach": 111,
     "saves": 0,
@@ -79,7 +89,7 @@
    "media_id": "17932667214437934",
    "posted_at": "2026-12-27T09:17+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
+    "at": "2026-12-29T19:25+05:00",
     "views": 113,
     "reach": 104,
     "saves": 0,
@@ -100,7 +110,7 @@
    "media_id": "18023860592979283",
    "posted_at": "2026-12-26T19:24+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
+    "at": "2026-12-29T19:25+05:00",
     "views": 103,
     "reach": 100,
     "saves": 0,
@@ -121,7 +131,7 @@
    "media_id": "17982025647177722",
    "posted_at": "2026-12-26T09:25+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
+    "at": "2026-12-29T19:25+05:00",
     "views": 106,
     "reach": 100,
     "saves": 0,
@@ -142,7 +152,7 @@
    "media_id": "18041325134884958",
    "posted_at": "2026-12-25T19:25+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
+    "at": "2026-12-29T19:25+05:00",
     "views": 0,
     "reach": 0,
     "saves": 0,
@@ -163,9 +173,9 @@
    "media_id": "18583779337078499",
    "posted_at": "2026-12-25T09:28+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
+    "at": "2026-12-29T19:25+05:00",
     "views": 118,
-    "reach": 101,
+    "reach": 102,
     "saves": 0,
     "shares": 0,
     "likes": 1,
@@ -184,7 +194,7 @@
    "media_id": "18048422738835783",
    "posted_at": "2026-12-24T19:35+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
+    "at": "2026-12-29T19:25+05:00",
     "views": 110,
     "reach": 100,
     "saves": 1,
@@ -205,7 +215,7 @@
    "media_id": "18135545308625823",
    "posted_at": "2026-12-24T09:30+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
+    "at": "2026-12-29T19:25+05:00",
     "views": 113,
     "reach": 101,
     "saves": 0,
@@ -226,7 +236,7 @@
    "media_id": "18139005821497806",
    "posted_at": "2026-12-23T19:31+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
+    "at": "2026-12-29T19:25+05:00",
     "views": 107,
     "reach": 96,
     "saves": 0,
@@ -247,7 +257,7 @@
    "media_id": "18036828071683887",
    "posted_at": "2026-12-23T09:22+05:00",
    "stats": {
-    "at": "2026-12-29T09:20+05:00",
+    "at": "2026-12-29T19:25+05:00",
     "views": 109,
     "reach": 96,
     "saves": 0,
@@ -625,7 +635,7 @@
  ],
  "notes": "status: ready = tayyor, hali joylanmagan (keyingi run birinchi shuni joylaydi); posted = joylangan.",
  "followers": {
-  "at": "2026-12-29T09:20+05:00",
+  "at": "2026-12-29T19:25+05:00",
   "count": 0
  }
 }
