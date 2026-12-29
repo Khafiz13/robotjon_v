@@ -1,0 +1,118 @@
+{
+ "slug": "022-shifokor",
+ "kasb": "shifokor",
+ "title": [
+  "Shifokorning",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: SHIFOKOR",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... shifokor!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Shifokor"
+  },
+  "S": {
+   "name": "Sardor",
+   "role": "Bemorning o'g'li",
+   "avatar": "S"
+  },
+  "X": {
+   "name": "Hamid ota",
+   "role": "Bemor, 70 yosh",
+   "avatar": "X"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "08:10",
+   "lines": [
+    "doktor, dadam 70 yoshda",
+    "bosimi 180, dori ichmaydi"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "08:10",
+   "lines": [
+    "meni eshitmaydi.",
+    "siz aytsangiz ichadi"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "08:11",
+   "lines": [
+    "chatga qo'shing.",
+    "doktorni eshitadilar"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "add",
+   "by": "S",
+   "who": "X"
+  },
+  {
+   "type": "msg",
+   "who": "X",
+   "time": "08:14",
+   "lines": [
+    "doktor, men 70 yil",
+    "dorisiz yashadim"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "08:15",
+   "lines": [
+    "bosimingiz 180, ota.",
+    "kuniga bitta tabletka"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "X",
+   "time": "08:16",
+   "lines": [
+    "mayli, ichaman.",
+    "lekin bitta shartim bor"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "X",
+   "time": "08:17",
+   "lines": [
+    "o'g'lim 5 yildir",
+    "sigaretni tashlayman",
+    "deydi. u tashlasa,",
+    "men ichaman"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "08:17",
+   "lines": [
+    "doktor, men chatdan",
+    "chiqib turay..."
+   ]
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "Shifokor do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "ertaga yangi kasb"
+ ],
+ "caption": "O'g'il: \"doktor, dadam dori ichmayapti, siz ayting\" 💊\nShifokor otani chatga qo'shdi... ota esa shart qo'ydi 🙂\n\nSizning dadangiz ham dori ichishga ko'nmaydimi? Izohda yozing 👇\n\n#robotjon #uzbek #shifokor #doktor #dadam"
+}
