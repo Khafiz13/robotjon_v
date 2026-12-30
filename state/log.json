@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "024-sotuvchi",
+   "kasb": "sotuvchi",
+   "status": "posted",
+   "media_id": "17923002525499014",
+   "posted_at": "2026-12-30T09:17+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "30-dekabr, kech soat 9. Mijoz: \"2 metrlik archa bormi?\" 🎄\nSotuvchi xursand: o'yinchoq ham, chiroq ham sovg'a. 1-yanvar ertalab esa yangi xabar keldi... 🙂\n\nSizda archa bormi yoki bu yil ham \"keyingi yil olamiz\"mi? Izohda yozing 👇\n\n#robotjon #uzbek #sotuvchi #archa #yangiyil"
+  },
+  {
    "slug": "023-fitnes-trener",
    "kasb": "fitnes-trener",
    "status": "posted",
@@ -520,6 +530,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-30-am.jpg",
+   "text": "30-dekabr. Reja: archa, olivye, sovg'a va «yangi yildan yangi hayot». Uchtasi tayyor. Bittasi har yilgidek kechikyapti.",
+   "media_id": "18130842841985120",
+   "posted_at": "2026-12-30T09:17+05:00"
+  },
   {
    "file": "stories/2026-12-29-pm.jpg",
    "text": "Yangi yilga 2 kun qoldi. Hamma «uydaman» deydi. Bozorda esa tirbandlik. Siz 31-dekabrda qayerda bo'lasiz?",
