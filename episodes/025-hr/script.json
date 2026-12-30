@@ -1,0 +1,132 @@
+{
+ "slug": "025-hr",
+ "kasb": "HR",
+ "title": [
+  "HRning",
+  "BIR KUNI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: HR",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... eych-ar!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "HR"
+  },
+  "K": {
+   "name": "Nilufar opa",
+   "role": "Xodim",
+   "avatar": "K"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "17:40",
+   "lines": [
+    "hammaga xushxabar!",
+    "rahbar yangi yil",
+    "sovg'asini tasdiqladi"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "17:41",
+   "lines": [
+    "voy! bonusmi?",
+    "13-oylikmi?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "17:42",
+   "lines": [
+    "yo qo'shimcha",
+    "dam olishmi?!"
+   ]
+  },
+  {
+   "type": "card",
+   "text": "10 DAQIQADAN KEYIN"
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "17:52",
+   "lines": [
+    "sovg'a: hammaga",
+    "2027-yil kalendari.",
+    "rahbarning surati bilan"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "17:53",
+   "lines": [
+    "...dam olish-chi?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "17:53",
+   "lines": [
+    "1-yanvar dam.",
+    "2-yanvar 9:00 da",
+    "yig'ilish bor"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "17:54",
+   "lines": [
+    "qanaqa yig'ilish?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "17:54",
+   "lines": [
+    "mavzu: nega 31-dekabr",
+    "hech kim ishlamadi"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "K",
+   "time": "17:55",
+   "lines": [
+    "31-dekabr",
+    "ertaga-ku?!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "17:55",
+   "lines": [
+    "rahbar oldindan",
+    "biladi"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "HR do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "keyingi kasb ertalab"
+ ],
+ "caption": "Kech soat 17:40. HR ish chatiga yozdi: \"Rahbar yangi yil sovg'asini tasdiqladi!\" 🎁\nXodimlar bonus kutdi... sovg'a esa boshqacha chiqdi 🙂\n\nSizning rahbaringiz ham 2-yanvarda yig'ilish qiladimi? Izohda yozing 👇\n\n#robotjon #uzbek #hr #ishxona #yangiyil"
+}
