@@ -1,0 +1,27 @@
+{
+ "slug": "024-sotuvchi",
+ "kasb": "sotuvchi",
+ "title": ["Sotuvchining", "BIR KUNI"],
+ "intro_card": "BUGUN ROBOTJON: SOTUVCHI",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... sotuvchi!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Archa sotuvchi"},
+  "O": {"name": "Madina", "role": "Mijoz", "avatar": "O"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "O", "time": "21:40", "lines": ["assalomu alaykum,", "2 metrlik archa bormi?"]},
+  {"type": "msg", "who": "R", "time": "21:41", "lines": ["bor! eng chiroylisi.", "bugun olib boramiz"], "mood": "xursand"},
+  {"type": "msg", "who": "O", "time": "21:42", "lines": ["o'yinchoqlari ham", "bilan bo'lsin"]},
+  {"type": "msg", "who": "R", "time": "21:42", "lines": ["mayli. chiroqlari", "ham sovg'a"], "mood": "xursand"},
+  {"type": "card", "text": "1-YANVAR, 10:00"},
+  {"type": "msg", "who": "O", "time": "10:00", "lines": ["assalomu alaykum.", "archani qaytarsam", "bo'ladimi?"]},
+  {"type": "msg", "who": "R", "time": "10:01", "lines": ["nega? biror", "nuqsoni bormi?"], "mood": "hayron"},
+  {"type": "msg", "who": "O", "time": "10:02", "lines": ["yo'q, zo'r archa.", "mehmonlar maqtadi"]},
+  {"type": "msg", "who": "O", "time": "10:02", "lines": ["lekin bayram tugadi.", "endi kerak emas"]},
+  {"type": "msg", "who": "R", "time": "10:03", "lines": ["...va pulini", "qaytaraymi?"], "mood": "jahli_chiqqan"},
+  {"type": "msg", "who": "O", "time": "10:03", "lines": ["ha. kelasi yil", "yana sizdan olaman"]},
+  {"type": "punch"}
+ ],
+ "cta": ["Sotuvchi do'stlaringizga yuboring", "va OBUNA bo'ling", "ertaga yangi kasb"],
+ "caption": "30-dekabr, kech soat 9. Mijoz: \"2 metrlik archa bormi?\" 🎄\nSotuvchi xursand: o'yinchoq ham, chiroq ham sovg'a. 1-yanvar ertalab esa yangi xabar keldi... 🙂\n\nSizda archa bormi yoki bu yil ham \"keyingi yil olamiz\"mi? Izohda yozing 👇\n\n#robotjon #uzbek #sotuvchi #archa #yangiyil"
+}
