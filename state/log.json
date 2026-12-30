@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "025-hr",
+   "kasb": "HR",
+   "status": "posted",
+   "media_id": "18102532754696200",
+   "posted_at": "2026-12-30T19:31+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "Kech soat 17:40. HR ish chatiga yozdi: \"Rahbar yangi yil sovg'asini tasdiqladi!\" 🎁\nXodimlar bonus kutdi... sovg'a esa boshqacha chiqdi 🙂\n\nSizning rahbaringiz ham 2-yanvarda yig'ilish qiladimi? Izohda yozing 👇\n\n#robotjon #uzbek #hr #ishxona #yangiyil"
+  },
+  {
    "slug": "024-sotuvchi",
    "kasb": "sotuvchi",
    "status": "posted",
@@ -540,6 +550,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-30-pm.jpg",
+   "text": "Ertaga yilning oxirgi kuni. 2026-yilni bitta so'z bilan ta'riflang. Robotjonniki: «ishladim». Sizniki?",
+   "media_id": "18151597123594662",
+   "posted_at": "2026-12-30T19:31+05:00"
+  },
   {
    "file": "stories/2026-12-30-am.jpg",
    "text": "30-dekabr. Reja: archa, olivye, sovg'a va «yangi yildan yangi hayot». Uchtasi tayyor. Bittasi har yilgidek kechikyapti.",
