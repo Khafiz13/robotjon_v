@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "026-taksist",
+   "kasb": "taksist",
+   "status": "posted",
+   "media_id": "18122435747595506",
+   "posted_at": "2026-12-31T09:24+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "31-dekabr, 23:41. Yo'lovchi: \"Uka, 00:00 gacha uyga yetkazing!\" 🚕\nTaksist gazni bosdi va ulgurdi... hisob-kitob esa qiziq chiqdi 🙂\n\nSiz yangi yilni qayerda kutib olasiz: uydami yoki yo'ldami? Izohda yozing 👇\n\n#robotjon #uzbek #taksist #taksi #yangiyil"
+  },
+  {
    "slug": "025-hr",
    "kasb": "HR",
    "status": "posted",
@@ -565,6 +575,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-31-am.jpg",
+   "text": "31-dekabr. Bugun hamma ishda, lekin hech kim ishlamayapti. Xayol: olivye va archada. Siz hozir qayerdasiz?",
+   "media_id": "18093942071329930",
+   "posted_at": "2026-12-31T09:25+05:00"
+  },
   {
    "file": "stories/2026-12-30-pm.jpg",
    "text": "Ertaga yilning oxirgi kuni. 2026-yilni bitta so'z bilan ta'riflang. Robotjonniki: «ishladim». Sizniki?",
