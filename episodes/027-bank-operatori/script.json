@@ -1,0 +1,26 @@
+{
+ "slug": "027-bank-operatori",
+ "kasb": "bank operatori",
+ "title": ["Bank operatorining", "31-DEKABRI"],
+ "intro_card": "BUGUN ROBOTJON: BANK OPERATORI",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... bank operatori!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Bank operatori"},
+  "K": {"name": "Dilbar opa", "role": "Mijoz", "avatar": "K"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "K", "time": "17:52", "lines": ["ukajon, kreditni", "bugun yopaman!", "yangi yilga qarzsiz"]},
+  {"type": "msg", "who": "R", "time": "17:52", "lines": ["barakalla opa!", "qoldiq: 4 mln 200 ming"], "mood": "xursand"},
+  {"type": "msg", "who": "K", "time": "17:54", "lines": ["mana, to'liq to'ladim.", "chekini bering"]},
+  {"type": "msg", "who": "R", "time": "17:55", "lines": ["kredit yopildi!", "yangi yil muborak"], "mood": "xursand"},
+  {"type": "card", "text": "2 DAQIQADAN KEYIN"},
+  {"type": "msg", "who": "K", "time": "17:57", "lines": ["ukajon, bitta savol"]},
+  {"type": "msg", "who": "K", "time": "17:57", "lines": ["sovg'alarga pul", "yetmay qoldi.", "kredit berasizmi?"]},
+  {"type": "msg", "who": "R", "time": "17:58", "lines": ["opa, siz qarzsiz", "kirmoqchi edingiz-ku"], "mood": "hayron"},
+  {"type": "msg", "who": "K", "time": "17:58", "lines": ["kirdim-ku!", "2 daqiqaga bo'lsa ham"]},
+  {"type": "msg", "who": "R", "time": "17:59", "lines": ["tabriklayman opa.", "siz bilan yana", "12 oy birgamiz"], "mood": "charchagan"},
+  {"type": "punch"}
+ ],
+ "cta": ["Bank operatori do'stlaringizga yuboring", "va OBUNA bo'ling", "keyingi kasb ertalab"],
+ "caption": "31-dekabr, 17:52. Mijoz: \"Kreditni yopaman, yangi yilga qarzsiz kiraman!\" 💳\nOperator xursand bo'ldi... lekin bu rejaning umri juda qisqa chiqdi 🙂\n\nSiz yangi yilga qarzsiz kiryapsizmi? Izohda yozing 👇\n\n#robotjon #uzbek #bank #kredit #yangiyil"
+}
