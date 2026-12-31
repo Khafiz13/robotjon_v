@@ -1,0 +1,27 @@
+{
+ "slug": "026-taksist",
+ "kasb": "taksist",
+ "title": ["Taksistning", "YANGI YILI"],
+ "intro_card": "BUGUN ROBOTJON: TAKSIST",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... taksist!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Taksist"},
+  "S": {"name": "Rustam aka", "role": "Yo'lovchi", "avatar": "S"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "S", "time": "23:41", "lines": ["uka, Yunusobodga, tez!", "00:00 gacha uyda", "bo'lishim shart"]},
+  {"type": "msg", "who": "R", "time": "23:41", "lines": ["xo'p aka,", "mahkam o'tiring"], "mood": "xursand"},
+  {"type": "msg", "who": "S", "time": "23:47", "lines": ["qizim aytdi: dada,", "kelmasangiz sovg'ani", "ochmayman"]},
+  {"type": "msg", "who": "R", "time": "23:48", "lines": ["tushundim aka.", "gazni bosdim"], "mood": "xursand"},
+  {"type": "card", "text": "11 DAQIQADAN KEYIN"},
+  {"type": "msg", "who": "R", "time": "23:59", "lines": ["aka, yetib keldik!", "1 daqiqa qoldi"], "mood": "xursand"},
+  {"type": "msg", "who": "S", "time": "23:59", "lines": ["rahmat uka!", "qancha bo'ldi?"]},
+  {"type": "msg", "who": "R", "time": "00:00", "lines": ["yangi yil bilan aka!", "2026-da o'tirib,", "2027-da tushdingiz"], "mood": "hayron"},
+  {"type": "msg", "who": "R", "time": "00:00", "lines": ["demak yo'l haqi", "ikki yillik"], "mood": "xursand"},
+  {"type": "msg", "who": "S", "time": "00:01", "lines": ["uka, insof bormi?!"]},
+  {"type": "msg", "who": "R", "time": "00:01", "lines": ["bor edi.", "o'tgan yilda qoldi"], "mood": "charchagan"},
+  {"type": "punch"}
+ ],
+ "cta": ["Taksist do'stlaringizga yuboring", "va OBUNA bo'ling", "ertaga yangi kasb"],
+ "caption": "31-dekabr, 23:41. Yo'lovchi: \"Uka, 00:00 gacha uyga yetkazing!\" 🚕\nTaksist gazni bosdi va ulgurdi... hisob-kitob esa qiziq chiqdi 🙂\n\nSiz yangi yilni qayerda kutib olasiz: uydami yoki yo'ldami? Izohda yozing 👇\n\n#robotjon #uzbek #taksist #taksi #yangiyil"
+}
