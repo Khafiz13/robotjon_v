@@ -1,6 +1,15 @@
 {
  "posts": [
   {
+   "slug": "027-bank-operatori",
+   "kasb": "bank operatori",
+   "status": "posted",
+   "media_id": "18007486350031377",
+   "posted_at": "2026-12-31T19:30+05:00",
+   "format": "reel",
+   "caption": "31-dekabr, 17:52. Mijoz: \"Kreditni yopaman, yangi yilga qarzsiz kiraman!\" 💳\nOperator xursand bo'ldi... lekin bu rejaning umri juda qisqa chiqdi 🙂\n\nSiz yangi yilga qarzsiz kiryapsizmi? Izohda yozing 👇\n\n#robotjon #uzbek #bank #kredit #yangiyil"
+  },
+  {
    "slug": "026-taksist",
    "kasb": "taksist",
    "status": "posted",
@@ -585,6 +594,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2026-12-31-pm.jpg",
+   "text": "Robotjon fakti: 12 ta tilak o'ylanadi. Kurantda hammasi esdan chiqadi. Siz nima tilaysiz?",
+   "media_id": "18119810738139695",
+   "posted_at": "2026-12-31T19:31+05:00"
+  },
   {
    "file": "stories/2026-12-31-am.jpg",
    "text": "31-dekabr. Bugun hamma ishda, lekin hech kim ishlamayapti. Xayol: olivye va archada. Siz hozir qayerdasiz?",
