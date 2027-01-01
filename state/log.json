@@ -6,7 +6,17 @@
    "status": "posted",
    "media_id": "17910752814354120",
    "posted_at": "2027-01-01T09:25+05:00",
-   "stats": null,
+   "stats": {
+    "at": "2027-01-01T19:22+05:00",
+    "views": 120,
+    "reach": 104,
+    "saves": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "avg_watch_ms": 10548,
+    "skip_rate": 0.473
+   },
    "format": "reel",
    "caption": "31-dekabr, 23:41. Mijoz: \"Yangi yilgacha yetkazasizmi? Archaga bitta shar kerak\" 🎄\nKuryer 9-qavatga chiqdi. Lift bor edi... faqat ishlamasdi 🙂\n\nSiz yangi yilni qayerda kutib oldingiz? Izohda yozing 👇\n\n#robotjon #uzbek #kuryer #dostavka #yangiyil"
   },
@@ -19,7 +29,7 @@
    "format": "reel",
    "caption": "31-dekabr, 17:52. Mijoz: \"Kreditni yopaman, yangi yilga qarzsiz kiraman!\" 💳\nOperator xursand bo'ldi... lekin bu rejaning umri juda qisqa chiqdi 🙂\n\nSiz yangi yilga qarzsiz kiryapsizmi? Izohda yozing 👇\n\n#robotjon #uzbek #bank #kredit #yangiyil",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 131,
     "reach": 120,
     "saves": 0,
@@ -37,7 +47,7 @@
    "media_id": "18122435747595506",
    "posted_at": "2026-12-31T09:24+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 117,
     "reach": 111,
     "saves": 0,
@@ -57,7 +67,7 @@
    "media_id": "18102532754696200",
    "posted_at": "2026-12-30T19:31+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 55,
     "reach": 51,
     "saves": 0,
@@ -78,7 +88,7 @@
    "media_id": "17923002525499014",
    "posted_at": "2026-12-30T09:17+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 114,
     "reach": 101,
     "saves": 0,
@@ -99,7 +109,7 @@
    "media_id": "18005586858030905",
    "posted_at": "2026-12-29T19:33+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 106,
     "reach": 95,
     "saves": 0,
@@ -120,7 +130,7 @@
    "media_id": "18126227818966324",
    "posted_at": "2026-12-29T09:28+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 0,
     "reach": 0,
     "saves": 0,
@@ -141,7 +151,7 @@
    "media_id": "18659706046017900",
    "posted_at": "2026-12-28T19:31+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 70,
     "reach": 61,
     "saves": 0,
@@ -162,7 +172,7 @@
    "media_id": "18114923222309813",
    "posted_at": "2026-12-28T09:17+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 112,
     "reach": 100,
     "saves": 0,
@@ -183,7 +193,7 @@
    "media_id": "18132463450799200",
    "posted_at": "2026-12-27T19:33+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 129,
     "reach": 111,
     "saves": 0,
@@ -204,7 +214,7 @@
    "media_id": "17932667214437934",
    "posted_at": "2026-12-27T09:17+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 113,
     "reach": 104,
     "saves": 0,
@@ -225,7 +235,7 @@
    "media_id": "18023860592979283",
    "posted_at": "2026-12-26T19:24+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 103,
     "reach": 100,
     "saves": 0,
@@ -246,7 +256,7 @@
    "media_id": "17982025647177722",
    "posted_at": "2026-12-26T09:25+05:00",
    "stats": {
-    "at": "2027-01-01T09:20+05:00",
+    "at": "2027-01-01T19:22+05:00",
     "views": 106,
     "reach": 100,
     "saves": 0,
@@ -786,7 +796,7 @@
  ],
  "notes": "status: ready = tayyor, hali joylanmagan (keyingi run birinchi shuni joylaydi); posted = joylangan.",
  "followers": {
-  "at": "2027-01-01T09:20+05:00",
+  "at": "2027-01-01T19:22+05:00",
   "count": 0
  }
 }

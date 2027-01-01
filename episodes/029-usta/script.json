@@ -1,0 +1,122 @@
+{
+ "slug": "029-usta",
+ "kasb": "usta",
+ "title": [
+  "Ustaning",
+  "1-YANVARI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: USTA",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... usta!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Usta"
+  },
+  "S": {
+   "name": "Botir aka",
+   "role": "Mijoz",
+   "avatar": "S"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "00:41",
+   "lines": [
+    "usta, yangi yil bilan!",
+    "vannada quvur yorildi!!!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "00:42",
+   "lines": [
+    "aka, hozir 1-yanvar,",
+    "soat 00:42-ku..."
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "00:42",
+   "lines": [
+    "mehmonlar suvda",
+    "raqsga tushyapti!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "00:43",
+   "lines": [
+    "xo'p, 15 daqiqada",
+    "boraman. ikki baravar"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "card",
+   "text": "1 SOATDAN KEYIN"
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "01:45",
+   "lines": [
+    "tayyor, aka.",
+    "quvur yangi, suv yo'q"
+   ],
+   "mood": "xursand"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "01:46",
+   "lines": [
+    "rahmat, uka! bank yopiq...",
+    "olivye, somsa, tort beray"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "01:47",
+   "lines": [
+    "aka, bugun 3 ta uyga",
+    "bordim. hammasi olivye"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "S",
+   "time": "01:47",
+   "lines": [
+    "demak tajribalisiz!",
+    "idishini ertaga qaytarasiz"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "01:48",
+   "lines": [
+    "yaxshi. uyga pul o'rniga",
+    "4 kilo olivye olib boraman"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "Usta do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "keyingi kasb ertalab"
+ ],
+ "caption": "1-yanvar, 00:41. \"Usta, vannada quvur yorildi! Mehmonlar suvda raqsga tushyapti!\" 🔧\nUsta yetib keldi, tuzatdi. Endi hisob-kitob vaqti keldi 🙂\n\nSizda ham bayramda nimadir buzilganmi? Izohda yozing 👇\n\n#robotjon #uzbek #usta #santexnik #yangiyil"
+}
