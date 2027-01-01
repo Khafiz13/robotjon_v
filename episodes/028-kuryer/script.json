@@ -1,0 +1,26 @@
+{
+ "slug": "028-kuryer",
+ "kasb": "kuryer",
+ "title": ["Kuryerning", "YANGI YILI"],
+ "intro_card": "BUGUN ROBOTJON: KURYER",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... kuryer!",
+ "people": {
+  "R": {"name": "Robotjon", "role": "Kuryer"},
+  "K": {"name": "Madina", "role": "Mijoz", "avatar": "O"}
+ },
+ "scenes": [
+  {"type": "msg", "who": "K", "time": "23:41", "lines": ["aka, yangi yilgacha", "yetkazasizmi?", "archaga 1 ta shar"]},
+  {"type": "msg", "who": "R", "time": "23:42", "lines": ["harakat qilaman!", "9-qavat, lift bormi?"], "mood": "xursand"},
+  {"type": "msg", "who": "K", "time": "23:42", "lines": ["lift bor.", "lekin ishlamaydi"]},
+  {"type": "card", "text": "18 DAQIQADAN KEYIN"},
+  {"type": "msg", "who": "R", "time": "00:00", "lines": ["yetib keldim!", "eshikni oching"], "mood": "charchagan"},
+  {"type": "msg", "who": "K", "time": "00:01", "lines": ["voy aka, kechikdingiz"]},
+  {"type": "msg", "who": "K", "time": "00:01", "lines": ["kurant chalinib bo'ldi.", "bekor qilsam maylimi?"]},
+  {"type": "msg", "who": "R", "time": "00:02", "lines": ["9 qavat piyoda", "chiqdim, singlim..."], "mood": "jahli_chiqqan"},
+  {"type": "msg", "who": "K", "time": "00:02", "lines": ["sharni o'zingizga", "qoldiring. sovg'a!"]},
+  {"type": "msg", "who": "R", "time": "00:03", "lines": ["rahmat. 2027-yilni", "zinapoyada kutib oldim"], "mood": "charchagan"},
+  {"type": "punch"}
+ ],
+ "cta": ["Kuryer do'stlaringizga yuboring", "va OBUNA bo'ling", "ertaga yangi kasb"],
+ "caption": "31-dekabr, 23:41. Mijoz: \"Yangi yilgacha yetkazasizmi? Archaga bitta shar kerak\" 🎄\nKuryer 9-qavatga chiqdi. Lift bor edi... faqat ishlamasdi 🙂\n\nSiz yangi yilni qayerda kutib oldingiz? Izohda yozing 👇\n\n#robotjon #uzbek #kuryer #dostavka #yangiyil"
+}
