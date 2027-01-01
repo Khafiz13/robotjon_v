@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "slug": "028-kuryer",
+   "kasb": "kuryer",
+   "status": "posted",
+   "media_id": "17910752814354120",
+   "posted_at": "2027-01-01T09:25+05:00",
+   "stats": null,
+   "format": "reel",
+   "caption": "31-dekabr, 23:41. Mijoz: \"Yangi yilgacha yetkazasizmi? Archaga bitta shar kerak\" 🎄\nKuryer 9-qavatga chiqdi. Lift bor edi... faqat ishlamasdi 🙂\n\nSiz yangi yilni qayerda kutib oldingiz? Izohda yozing 👇\n\n#robotjon #uzbek #kuryer #dostavka #yangiyil"
+  },
+  {
    "slug": "027-bank-operatori",
    "kasb": "bank operatori",
    "status": "posted",
@@ -605,6 +615,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2027-01-01-am.jpg",
+   "text": "1-yanvar, 2027. Yilning eng jim ertalabi: hamma uxlayapti, faqat budilnik bilmagan. Siz soat nechada turdingiz?",
+   "media_id": "17928333039450655",
+   "posted_at": "2027-01-01T09:26+05:00"
+  },
   {
    "file": "stories/2026-12-31-pm.jpg",
    "text": "Robotjon fakti: 12 ta tilak o'ylanadi. Kurantda hammasi esdan chiqadi. Siz nima tilaysiz?",
