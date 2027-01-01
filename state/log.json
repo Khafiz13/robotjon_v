@@ -1,6 +1,15 @@
 {
  "posts": [
   {
+   "slug": "029-usta",
+   "kasb": "usta",
+   "status": "posted",
+   "media_id": "17975086209248217",
+   "posted_at": "2027-01-01T19:27+05:00",
+   "format": "reel",
+   "caption": "1-yanvar, 00:41. \"Usta, vannada quvur yorildi! Mehmonlar suvda raqsga tushyapti!\" 🔧\nUsta yetib keldi, tuzatdi. Endi hisob-kitob vaqti keldi 🙂\n\nSizda ham bayramda nimadir buzilganmi? Izohda yozing 👇\n\n#robotjon #uzbek #usta #santexnik #yangiyil"
+  },
+  {
    "slug": "028-kuryer",
    "kasb": "kuryer",
    "status": "posted",
@@ -625,6 +634,12 @@
   }
  ],
  "stories": [
+  {
+   "file": "stories/2027-01-01-pm.jpg",
+   "text": "1-yanvar kechqurun. Muzlatkichda: 3 xil salat, 2 ta tort va «ertadan parhez» qarori. Sizda nima qoldi?",
+   "media_id": "18018396506768409",
+   "posted_at": "2027-01-01T19:28+05:00"
+  },
   {
    "file": "stories/2027-01-01-am.jpg",
    "text": "1-yanvar, 2027. Yilning eng jim ertalabi: hamma uxlayapti, faqat budilnik bilmagan. Siz soat nechada turdingiz?",
