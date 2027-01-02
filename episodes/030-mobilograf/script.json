@@ -1,0 +1,121 @@
+{
+ "slug": "030-mobilograf",
+ "kasb": "mobilograf",
+ "title": [
+  "Mobilografning",
+  "2-YANVARI"
+ ],
+ "intro_card": "BUGUN ROBOTJON: MOBILOGRAF",
+ "intro_tts": "[playful] Bugun Ro'bo'tjon... mobilograf!",
+ "people": {
+  "R": {
+   "name": "Robotjon",
+   "role": "Mobilograf"
+  },
+  "O": {
+   "name": "Malika",
+   "role": "Kelin",
+   "avatar": "O"
+  }
+ },
+ "scenes": [
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "10:15",
+   "lines": [
+    "aka, salom! to'y videomiz",
+    "qachon tayyor bo'ladi?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:16",
+   "lines": [
+    "singlim, to'y 30-dekabr",
+    "edi. bugun 2-yanvar"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "10:16",
+   "lines": [
+    "kuyov bilan urishdik.",
+    "videodan uni olib tashlang"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "10:17",
+   "lines": [
+    "kuyovni?!",
+    "to'y videosidan?"
+   ],
+   "mood": "hayron"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "10:18",
+   "lines": [
+    "ha. faqat men, oyim",
+    "va 300 ta mehmon qolsin"
+   ]
+  },
+  {
+   "type": "card",
+   "text": "3 SOATDAN KEYIN"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "13:20",
+   "lines": [
+    "aka, to'xtang!",
+    "yarashdik!"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "13:21",
+   "lines": [
+    "singlim, kuyovni",
+    "212 ta kadrdan o'chirdim"
+   ],
+   "mood": "jahli_chiqqan"
+  },
+  {
+   "type": "msg",
+   "who": "O",
+   "time": "13:21",
+   "lines": [
+    "unda qaytaring.",
+    "lekin tekin-a?"
+   ]
+  },
+  {
+   "type": "msg",
+   "who": "R",
+   "time": "13:22",
+   "lines": [
+    "yaxshi. kuyovni papkada",
+    "saqlab qo'yaman. ehtiyotga"
+   ],
+   "mood": "charchagan"
+  },
+  {
+   "type": "punch"
+  }
+ ],
+ "cta": [
+  "Mobilograf do'stlaringizga yuboring",
+  "va OBUNA bo'ling",
+  "keyingi kasb kechqurun"
+ ],
+ "caption": "2-yanvar, 10:15. Kelin: \"Aka, to'y videosidan bitta odamni olib tashlang\" 🎬\nMobilograf hayron qoldi. Chunki o'sha odam... kuyov edi 🙂\n\nSiz to'y videongizni qayta montaj qildirganmisiz? Izohda yozing 👇\n\n#robotjon #uzbek #mobilograf #toy #toyvideo"
+}
